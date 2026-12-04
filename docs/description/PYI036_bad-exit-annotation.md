@@ -1,5 +1,6 @@
 # bad-exit-annotation (PYI036)
 Added in v0.0.279 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-pyi linter.

@@ -1,5 +1,6 @@
 # reimplemented-container-builtin (PIE807)
 Added in v0.0.208 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the flake8-pie linter.
@@ -15,6 +16,7 @@ from dataclasses import dataclass, field
 @dataclass
 class Foo:
     bar: list[int] = field(default_factory=lambda: [])
+    baz: dict[str, int] = field(default_factory=lambda: {})
 ```
 ## Use instead:
 ```

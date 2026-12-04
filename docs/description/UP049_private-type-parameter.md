@@ -1,5 +1,6 @@
 # private-type-parameter (UP049)
 Added in 0.12.0 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the pyupgrade linter.

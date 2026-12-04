@@ -1,5 +1,6 @@
 # ellipsis-in-non-empty-class-body (PYI013)
 Added in v0.0.270 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the flake8-pyi linter.

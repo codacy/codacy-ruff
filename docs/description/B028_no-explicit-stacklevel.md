@@ -1,5 +1,6 @@
 # no-explicit-stacklevel (B028)
 Added in v0.0.257 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-bugbear linter.

@@ -1,5 +1,6 @@
 # dataclass-enum (RUF049)
 Added in 0.12.0 ·
+Category: correctness ·
 Related issues ·
 View source
 ## What it does

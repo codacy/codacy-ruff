@@ -1,5 +1,6 @@
 # blanket-noqa (PGH004)
 Added in v0.0.200 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the pygrep-hooks linter.

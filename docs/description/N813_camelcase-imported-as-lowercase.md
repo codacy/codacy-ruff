@@ -1,5 +1,6 @@
 # camelcase-imported-as-lowercase (N813)
 Added in v0.0.82 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the pep8-naming linter.

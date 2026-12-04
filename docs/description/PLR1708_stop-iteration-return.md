@@ -1,5 +1,6 @@
 # stop-iteration-return (PLR1708)
 Added in 0.16.0 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the Pylint linter.

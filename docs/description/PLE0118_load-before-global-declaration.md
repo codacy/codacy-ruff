@@ -1,5 +1,6 @@
 # load-before-global-declaration (PLE0118)
 Added in v0.0.174 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the Pylint linter.

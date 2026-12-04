@@ -1,5 +1,6 @@
 # non-pep695-generic-function (UP047)
 Added in 0.12.0 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the pyupgrade linter.
@@ -16,13 +17,11 @@ in Python 3.13.
 Not all type checkers fully support PEP 695 yet, so even valid fixes suggested by this rule may
 cause type checking to fail.
 Fix safety
-This fix is marked unsafe, as PEP 695 uses inferred variance for type parameters, instead of
-the covariant and contravariant keywords used by TypeVar variables. As such, replacing a
-TypeVar variable with an inline type parameter may change its variance.
-Additionally, if the rule cannot determine whether a parameter annotation corresponds to a type
-variable (e.g. for a type imported from another module), it will not add the type to the generic
-type parameter list. This causes the function to have a mix of old-style type variables and
-new-style generic type parameters, which will be rejected by type checkers.
+This fix is marked unsafe because the rule may be unable to determine whether a parameter
+annotation corresponds to a type variable (e.g. for a type imported from another module). In
+that case, the fix does not add the type to the generic type parameter list. This causes the
+function to have a mix of old-style type variables and new-style generic type parameters, which
+will be rejected by type checkers.
 ## Example
 ```
 from typing import TypeVar

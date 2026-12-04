@@ -1,5 +1,6 @@
 # non-pep604-annotation-optional (UP045)
 Added in 0.12.0 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the pyupgrade linter.

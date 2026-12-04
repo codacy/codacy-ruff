@@ -1,5 +1,6 @@
 # empty-method-without-abstract-decorator (B027)
 Added in v0.0.118 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-bugbear linter.

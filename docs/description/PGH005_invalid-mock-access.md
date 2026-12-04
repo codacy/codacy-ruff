@@ -1,5 +1,6 @@
 # invalid-mock-access (PGH005)
 Added in v0.0.266 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the pygrep-hooks linter.

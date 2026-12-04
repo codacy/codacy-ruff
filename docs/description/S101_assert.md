@@ -1,5 +1,6 @@
 # assert (S101)
 Added in v0.0.116 ·
+Category: restriction ·
 Related issues ·
 View source
 Derived from the flake8-bandit linter.

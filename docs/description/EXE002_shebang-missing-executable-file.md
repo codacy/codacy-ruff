@@ -1,5 +1,6 @@
 # shebang-missing-executable-file (EXE002)
 Added in v0.0.233 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the flake8-executable linter.

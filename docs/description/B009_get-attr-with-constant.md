@@ -1,5 +1,6 @@
 # get-attr-with-constant (B009)
 Added in v0.0.110 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the flake8-bugbear linter.

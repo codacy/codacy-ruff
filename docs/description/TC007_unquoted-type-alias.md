@@ -1,5 +1,6 @@
 # unquoted-type-alias (TC007)
 Added in 0.10.0 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the flake8-type-checking linter.

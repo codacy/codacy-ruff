@@ -1,5 +1,6 @@
 # missing-new-line-after-section-name (D406)
 Added in v0.0.71 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the pydocstyle linter.

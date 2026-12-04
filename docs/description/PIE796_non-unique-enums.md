@@ -1,5 +1,6 @@
 # non-unique-enums (PIE796)
 Added in v0.0.224 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-pie linter.

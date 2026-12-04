@@ -1,5 +1,6 @@
 # too-many-statements (PLR0915)
 Added in v0.0.240 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the Pylint linter.

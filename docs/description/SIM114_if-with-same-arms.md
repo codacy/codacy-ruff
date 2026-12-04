@@ -1,5 +1,6 @@
 # if-with-same-arms (SIM114)
 Added in v0.0.246 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-simplify linter.

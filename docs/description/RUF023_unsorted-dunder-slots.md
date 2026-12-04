@@ -1,5 +1,6 @@
 # unsorted-dunder-slots (RUF023)
 Added in 0.8.0 ·
+Category: style ·
 Related issues ·
 View source
 Fix is sometimes available.

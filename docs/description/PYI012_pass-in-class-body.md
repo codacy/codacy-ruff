@@ -1,5 +1,6 @@
 # pass-in-class-body (PYI012)
 Added in v0.0.260 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the flake8-pyi linter.

@@ -1,5 +1,6 @@
 # complex-structure (C901)
 Added in v0.0.127 ·
+Category: restriction ·
 Related issues ·
 View source
 Derived from the mccabe linter.

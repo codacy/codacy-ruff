@@ -1,5 +1,6 @@
 # type-check-without-type-error (TRY004)
 Added in v0.0.230 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the tryceratops linter.

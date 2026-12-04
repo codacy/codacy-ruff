@@ -1,5 +1,6 @@
 # pytest-composite-assertion (PT018)
 Added in v0.0.208 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-pytest-style linter.

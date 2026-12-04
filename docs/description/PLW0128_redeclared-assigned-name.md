@@ -1,5 +1,6 @@
 # redeclared-assigned-name (PLW0128)
 Added in 0.5.0 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the Pylint linter.

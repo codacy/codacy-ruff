@@ -1,5 +1,6 @@
 # ambiguous-class-name (E742)
 Added in v0.0.35 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the pycodestyle linter.

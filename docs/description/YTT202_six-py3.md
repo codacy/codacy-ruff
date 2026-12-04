@@ -1,5 +1,6 @@
 # six-py3 (YTT202)
 Added in v0.0.113 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-2020 linter.

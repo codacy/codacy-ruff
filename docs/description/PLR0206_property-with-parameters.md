@@ -1,5 +1,6 @@
 # property-with-parameters (PLR0206)
 Added in v0.0.153 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the Pylint linter.

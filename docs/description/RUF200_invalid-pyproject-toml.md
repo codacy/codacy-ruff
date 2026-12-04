@@ -1,5 +1,6 @@
 # invalid-pyproject-toml (RUF200)
 Added in v0.0.271 ·
+Category: correctness ·
 Related issues ·
 View source
 ## What it does

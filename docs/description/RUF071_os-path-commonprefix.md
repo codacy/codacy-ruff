@@ -1,5 +1,6 @@
 # os-path-commonprefix (RUF071)
 Added in 0.17.0 ·
+Category: suspicious ·
 Related issues ·
 View source
 Fix is sometimes available.

@@ -1,5 +1,6 @@
 # undefined-local-with-import-star (F403)
 Added in v0.0.18 ·
+Category: restriction ·
 Related issues ·
 View source
 Derived from the Pyflakes linter.

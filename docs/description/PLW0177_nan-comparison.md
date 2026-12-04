@@ -1,5 +1,6 @@
 # nan-comparison (PLW0177)
 Added in 0.12.0 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the Pylint linter.

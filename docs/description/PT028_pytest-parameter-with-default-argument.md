@@ -1,5 +1,6 @@
 # pytest-parameter-with-default-argument (PT028)
 Added in 0.12.0 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-pytest-style linter.

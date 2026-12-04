@@ -1,5 +1,6 @@
 # subprocess-run-without-check (PLW1510)
 Added in v0.0.285 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the Pylint linter.

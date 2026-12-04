@@ -1,5 +1,6 @@
 # binary-op-exception (PLW0711)
 Added in v0.0.258 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the Pylint linter.

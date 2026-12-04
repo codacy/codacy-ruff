@@ -1,5 +1,6 @@
 # os-path-getctime (PTH205)
 Added in v0.0.279 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-use-pathlib linter.

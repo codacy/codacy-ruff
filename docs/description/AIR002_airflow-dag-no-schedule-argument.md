@@ -1,5 +1,6 @@
 # airflow-dag-no-schedule-argument (AIR002)
 Added in 0.13.0 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the Airflow linter.

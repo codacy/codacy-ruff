@@ -1,5 +1,6 @@
 # map-int-version-parsing (RUF048)
 Added in 0.10.0 ·
+Category: suspicious ·
 Related issues ·
 View source
 ## What it does

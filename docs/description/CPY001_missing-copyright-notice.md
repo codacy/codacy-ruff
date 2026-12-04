@@ -1,5 +1,6 @@
 # missing-copyright-notice (CPY001)
 Added in 0.16.0 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-copyright linter.

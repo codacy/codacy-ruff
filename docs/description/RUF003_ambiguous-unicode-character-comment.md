@@ -1,5 +1,6 @@
 # ambiguous-unicode-character-comment (RUF003)
 Added in v0.0.108 ·
+Category: security ·
 Related issues ·
 View source
 ## What it does

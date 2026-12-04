@@ -1,5 +1,6 @@
 # signature-in-docstring (D402)
 Added in v0.0.70 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the pydocstyle linter.

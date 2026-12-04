@@ -1,5 +1,6 @@
 # extraneous-parentheses (UP034)
 Added in v0.0.228 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the pyupgrade linter.

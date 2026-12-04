@@ -1,5 +1,6 @@
 # logging-redundant-exc-info (G202)
 Added in v0.0.236 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the flake8-logging-format linter.

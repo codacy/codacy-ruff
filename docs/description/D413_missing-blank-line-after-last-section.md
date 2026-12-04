@@ -1,5 +1,6 @@
 # missing-blank-line-after-last-section (D413)
 Added in v0.0.71 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the pydocstyle linter.

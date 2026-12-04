@@ -1,5 +1,6 @@
 # typed-argument-default-in-stub (PYI011)
 Added in v0.0.253 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-pyi linter.

@@ -1,5 +1,6 @@
 # useless-import-alias (PLC0414)
 Added in v0.0.156 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the Pylint linter.

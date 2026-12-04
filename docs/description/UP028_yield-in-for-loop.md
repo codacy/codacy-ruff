@@ -1,5 +1,6 @@
 # yield-in-for-loop (UP028)
 Added in v0.0.210 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the pyupgrade linter.

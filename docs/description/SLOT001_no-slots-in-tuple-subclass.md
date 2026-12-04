@@ -1,5 +1,6 @@
 # no-slots-in-tuple-subclass (SLOT001)
 Added in v0.0.273 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-slots linter.

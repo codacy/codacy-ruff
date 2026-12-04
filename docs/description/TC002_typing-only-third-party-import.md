@@ -1,5 +1,6 @@
 # typing-only-third-party-import (TC002)
 Added in 0.8.0 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-type-checking linter.

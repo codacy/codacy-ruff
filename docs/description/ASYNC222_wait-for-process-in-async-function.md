@@ -1,5 +1,6 @@
 # wait-for-process-in-async-function (ASYNC222)
 Added in 0.5.0 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-async linter.

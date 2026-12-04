@@ -1,5 +1,6 @@
 # generic-not-last-base-class (PYI059)
 Added in 0.13.0 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the flake8-pyi linter.

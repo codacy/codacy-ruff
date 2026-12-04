@@ -1,5 +1,6 @@
 # mutable-dataclass-default (RUF008)
 Added in v0.0.262 ·
+Category: suspicious ·
 Related issues ·
 View source
 ## What it does

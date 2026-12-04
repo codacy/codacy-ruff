@@ -1,5 +1,6 @@
 # fast-api-non-annotated-dependency (FAST002)
 Added in 0.8.0 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the FastAPI linter.

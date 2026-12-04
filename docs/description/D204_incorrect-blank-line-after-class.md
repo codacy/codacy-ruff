@@ -1,5 +1,6 @@
 # incorrect-blank-line-after-class (D204)
 Added in v0.0.70 ·
+Category: formatting ·
 Related issues ·
 View source
 Derived from the pydocstyle linter.

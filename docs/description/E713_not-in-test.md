@@ -1,5 +1,6 @@
 # not-in-test (E713)
 Added in v0.0.28 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the pycodestyle linter.

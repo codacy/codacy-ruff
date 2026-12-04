@@ -1,5 +1,6 @@
 # stdlib-module-shadowing (A005)
 Added in 0.9.0 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-builtins linter.

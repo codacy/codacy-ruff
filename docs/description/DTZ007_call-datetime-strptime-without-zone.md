@@ -1,5 +1,6 @@
 # call-datetime-strptime-without-zone (DTZ007)
 Added in v0.0.188 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-datetimez linter.

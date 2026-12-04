@@ -1,5 +1,6 @@
 # zip-dict-keys-and-values (SIM911)
 Added in v0.2.0 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the flake8-simplify linter.

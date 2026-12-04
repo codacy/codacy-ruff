@@ -1,5 +1,6 @@
 # blocking-http-call-httpx-in-async-function (ASYNC212)
 Added in 0.15.0 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-async linter.

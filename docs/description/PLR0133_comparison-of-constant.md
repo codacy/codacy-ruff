@@ -1,5 +1,6 @@
 # comparison-of-constant (PLR0133)
 Added in v0.0.221 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the Pylint linter.

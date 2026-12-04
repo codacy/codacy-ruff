@@ -1,5 +1,6 @@
 # fromisoformat-replace-z (FURB162)
 Added in 0.12.0 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the refurb linter.

@@ -1,5 +1,6 @@
 # unsorted-dunder-all (RUF022)
 Added in 0.8.0 ·
+Category: style ·
 Related issues ·
 View source
 Fix is sometimes available.

@@ -1,5 +1,6 @@
 # len-test (PLC1802)
 Added in 0.10.0 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the Pylint linter.

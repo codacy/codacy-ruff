@@ -1,5 +1,6 @@
 # over-indentation (D208)
 Added in v0.0.75 ·
+Category: formatting ·
 Related issues ·
 View source
 Derived from the pydocstyle linter.

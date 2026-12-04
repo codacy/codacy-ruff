@@ -1,5 +1,6 @@
 # replace-universal-newlines (UP021)
 Added in v0.0.196 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the pyupgrade linter.

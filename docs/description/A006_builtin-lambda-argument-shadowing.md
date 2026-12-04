@@ -1,5 +1,6 @@
 # builtin-lambda-argument-shadowing (A006)
 Added in 0.9.0 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-builtins linter.

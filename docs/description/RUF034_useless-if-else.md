@@ -1,5 +1,6 @@
 # useless-if-else (RUF034)
 Added in 0.9.0 ·
+Category: correctness ·
 Related issues ·
 View source
 ## What it does

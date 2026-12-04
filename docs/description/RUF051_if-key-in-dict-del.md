@@ -1,5 +1,6 @@
 # if-key-in-dict-del (RUF051)
 Added in 0.10.0 ·
+Category: complexity ·
 Related issues ·
 View source
 Fix is always available.

@@ -1,5 +1,6 @@
 # assignment-in-assert (RUF018)
 Added in v0.2.0 ·
+Category: suspicious ·
 Related issues ·
 View source
 ## What it does

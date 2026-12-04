@@ -1,5 +1,6 @@
 # no-blank-line-after-section (D410)
 Added in v0.0.71 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the pydocstyle linter.

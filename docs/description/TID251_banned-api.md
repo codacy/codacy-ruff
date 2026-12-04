@@ -1,5 +1,6 @@
 # banned-api (TID251)
 Added in v0.0.201 ·
+Category: restriction ·
 Related issues ·
 View source
 Derived from the flake8-tidy-imports linter.

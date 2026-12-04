@@ -1,5 +1,6 @@
 # invalid-escape-sequence (W605)
 Added in v0.0.85 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the pycodestyle linter.

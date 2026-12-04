@@ -1,5 +1,6 @@
 # blank-lines-between-header-and-content (D412)
 Added in v0.0.71 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the pydocstyle linter.

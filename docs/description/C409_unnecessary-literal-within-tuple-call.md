@@ -1,5 +1,6 @@
 # unnecessary-literal-within-tuple-call (C409)
 Added in v0.0.66 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the flake8-comprehensions linter.

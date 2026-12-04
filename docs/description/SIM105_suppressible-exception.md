@@ -1,5 +1,6 @@
 # suppressible-exception (SIM105)
 Added in v0.0.211 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-simplify linter.

@@ -1,5 +1,6 @@
 # single-item-membership-test (FURB171)
 Added in 0.15.0 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the refurb linter.

@@ -1,5 +1,6 @@
 # manual-from-import (PLR0402)
 Added in v0.0.155 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the Pylint linter.

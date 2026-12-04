@@ -1,5 +1,6 @@
 # collection-literal-concatenation (RUF005)
 Added in v0.0.227 ·
+Category: pedantic ·
 Related issues ·
 View source
 Fix is sometimes available.

@@ -1,5 +1,6 @@
 # blank-line-after-function (D202)
 Added in v0.0.70 ·
+Category: formatting ·
 Related issues ·
 View source
 Derived from the pydocstyle linter.

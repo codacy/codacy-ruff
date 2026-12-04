@@ -1,5 +1,6 @@
 # import-outside-top-level (PLC0415)
 Added in 0.12.0 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the Pylint linter.

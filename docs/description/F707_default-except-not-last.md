@@ -1,5 +1,6 @@
 # default-except-not-last (F707)
 Added in v0.0.28 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the Pyflakes linter.

@@ -1,6 +1,6 @@
 {
     "name": "ruff",
-    "version": "0.16.8",
+    "version": "0.17.6",
     "patterns": [
         {
             "patternId": "AIR001_airflow-variable-name-task-id-mismatch",
@@ -171,7 +171,7 @@
             "enabled": false
         },
         {
-            "patternId": "ANN201_missing-return-type-undocumented-public-function",
+            "patternId": "ANN201_missing-return-type-public-function",
             "level": "Warning",
             "category": "Documentation",
             "parameters": [],
@@ -323,7 +323,7 @@
             "category": "Security",
             "scanType": "SAST",
             "parameters": [],
-            "enabled": true
+            "enabled": false
         },
         {
             "patternId": "S102_exec-builtin",

@@ -1,5 +1,6 @@
 # pandas-use-of-dot-read-table (PD012)
 Added in v0.0.188 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the pandas-vet linter.

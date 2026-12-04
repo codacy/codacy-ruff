@@ -1,5 +1,6 @@
 # pytest-duplicate-parametrize-test-cases (PT014)
 Added in v0.0.285 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the flake8-pytest-style linter.

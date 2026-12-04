@@ -1,5 +1,6 @@
 # string-dot-format-extra-named-arguments (F522)
 Added in v0.0.139 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the Pyflakes linter.

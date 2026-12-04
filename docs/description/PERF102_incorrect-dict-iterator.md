@@ -1,5 +1,6 @@
 # incorrect-dict-iterator (PERF102)
 Added in v0.0.273 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the Perflint linter.
@@ -19,12 +20,16 @@ most cases.
 ## Example
 ```
 obj = {"a": 1, "b": 2}
-for key, value in obj.items():
+for key, _value in obj.items():
+    print(key)
+for _key, value in obj.items():
     print(value)
 ```
 ## Use instead:
 ```
 obj = {"a": 1, "b": 2}
+for key in obj.keys():
+    print(key)
 for value in obj.values():
     print(value)
 Fix safety

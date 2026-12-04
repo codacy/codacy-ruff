@@ -1,5 +1,6 @@
 # set-attr-with-constant (B010)
 Added in v0.0.111 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the flake8-bugbear linter.

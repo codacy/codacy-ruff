@@ -1,5 +1,6 @@
 # forward-annotation-syntax-error (F722)
 Added in v0.0.39 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the Pyflakes linter.

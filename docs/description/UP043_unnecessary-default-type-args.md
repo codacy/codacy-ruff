@@ -1,5 +1,6 @@
 # unnecessary-default-type-args (UP043)
 Added in 0.8.0 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the pyupgrade linter.

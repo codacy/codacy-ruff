@@ -1,5 +1,6 @@
 # prohibited-trailing-comma (COM819)
 Added in v0.0.223 ·
+Category: formatting ·
 Related issues ·
 View source
 Derived from the flake8-commas linter.

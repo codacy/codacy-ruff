@@ -1,5 +1,6 @@
 # no-slots-in-str-subclass (SLOT000)
 Added in v0.0.273 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-slots linter.

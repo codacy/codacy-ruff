@@ -1,5 +1,6 @@
 # duplicate-bases (PLE0241)
 Added in v0.0.269 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the Pylint linter.

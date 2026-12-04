@@ -1,5 +1,6 @@
 # logging-exc-info (G201)
 Added in v0.0.236 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the flake8-logging-format linter.

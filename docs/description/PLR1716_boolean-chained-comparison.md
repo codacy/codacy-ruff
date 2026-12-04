@@ -1,5 +1,6 @@
 # boolean-chained-comparison (PLR1716)
 Added in 0.9.0 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the Pylint linter.

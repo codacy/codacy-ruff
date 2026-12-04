@@ -1,5 +1,6 @@
 # yield-in-init (PLE0100)
 Added in v0.0.245 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the Pylint linter.

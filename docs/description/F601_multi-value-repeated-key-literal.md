@@ -1,5 +1,6 @@
 # multi-value-repeated-key-literal (F601)
 Added in v0.0.30 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the Pyflakes linter.

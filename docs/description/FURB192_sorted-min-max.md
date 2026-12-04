@@ -1,5 +1,6 @@
 # sorted-min-max (FURB192)
 Added in 0.16.0 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the refurb linter.

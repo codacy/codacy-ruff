@@ -1,5 +1,6 @@
 # quadratic-list-summation (RUF017)
 Added in v0.0.285 ·
+Category: performance ·
 Related issues ·
 View source
 Fix is always available.

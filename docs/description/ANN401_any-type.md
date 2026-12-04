@@ -1,5 +1,6 @@
 # any-type (ANN401)
 Added in v0.0.108 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-annotations linter.

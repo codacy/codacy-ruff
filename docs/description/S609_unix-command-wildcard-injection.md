@@ -1,5 +1,6 @@
 # unix-command-wildcard-injection (S609)
 Added in v0.0.271 ·
+Category: security ·
 Related issues ·
 View source
 Derived from the flake8-bandit linter.

@@ -1,5 +1,6 @@
 # boolean-type-hint-positional-argument (FBT001)
 Added in v0.0.127 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-boolean-trap linter.

@@ -1,5 +1,6 @@
 # cancel-scope-no-checkpoint (ASYNC100)
 Added in v0.0.269 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-async linter.

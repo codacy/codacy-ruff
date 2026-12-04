@@ -1,5 +1,6 @@
 # too-many-return-statements (PLR0911)
 Added in v0.0.242 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the Pylint linter.

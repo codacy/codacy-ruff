@@ -1,5 +1,6 @@
 # type-alias-without-annotation (PYI026)
 Added in v0.0.279 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the flake8-pyi linter.

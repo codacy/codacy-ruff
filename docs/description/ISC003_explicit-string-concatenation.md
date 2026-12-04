@@ -1,5 +1,6 @@
 # explicit-string-concatenation (ISC003)
 Added in v0.0.201 ·
+Category: restriction ·
 Related issues ·
 View source
 Derived from the flake8-implicit-str-concat linter.

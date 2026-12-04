@@ -1,5 +1,6 @@
 # blind-except (BLE001)
 Added in v0.0.127 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-blind-except linter.

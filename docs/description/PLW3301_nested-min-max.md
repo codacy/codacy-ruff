@@ -1,5 +1,6 @@
 # nested-min-max (PLW3301)
 Added in v0.0.266 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the Pylint linter.

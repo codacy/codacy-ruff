@@ -26,7 +26,7 @@
     <module name="ANN001_missing-type-function-argument" />
     <module name="ANN002_missing-type-args" />
     <module name="ANN003_missing-type-kwargs" />
-    <module name="ANN201_missing-return-type-undocumented-public-function" />
+    <module name="ANN201_missing-return-type-public-function" />
     <module name="ANN202_missing-return-type-private-function" />
     <module name="ANN204_missing-return-type-special-method" />
     <module name="ANN205_missing-return-type-static-method" />

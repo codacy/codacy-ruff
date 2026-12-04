@@ -1,5 +1,6 @@
 # static-join-to-f-string (FLY002)
 Added in v0.0.266 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the flynt linter.

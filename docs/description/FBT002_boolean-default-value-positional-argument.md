@@ -1,5 +1,6 @@
 # boolean-default-value-positional-argument (FBT002)
 Added in v0.0.127 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-boolean-trap linter.

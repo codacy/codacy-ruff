@@ -1,5 +1,6 @@
 # unnecessary-literal-within-dict-call (C418)
 Added in v0.0.262 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the flake8-comprehensions linter.

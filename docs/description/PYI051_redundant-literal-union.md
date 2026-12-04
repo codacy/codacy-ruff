@@ -1,5 +1,6 @@
 # redundant-literal-union (PYI051)
 Added in v0.0.283 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-pyi linter.

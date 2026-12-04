@@ -1,5 +1,6 @@
 # format-literals (UP030)
 Added in v0.0.218 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the pyupgrade linter.

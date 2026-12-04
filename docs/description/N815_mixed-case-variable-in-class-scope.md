@@ -1,5 +1,6 @@
 # mixed-case-variable-in-class-scope (N815)
 Added in v0.0.89 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the pep8-naming linter.

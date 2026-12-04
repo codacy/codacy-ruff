@@ -1,5 +1,6 @@
 # numpy-deprecated-type-alias (NPY001)
 Added in v0.0.247 ·
+Category: suspicious ·
 Related issues ·
 View source
 Fix is sometimes available.

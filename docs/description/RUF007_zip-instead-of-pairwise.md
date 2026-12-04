@@ -1,5 +1,6 @@
 # zip-instead-of-pairwise (RUF007)
 Added in v0.0.257 ·
+Category: complexity ·
 Related issues ·
 View source
 Fix is sometimes available.

@@ -1,5 +1,6 @@
 # invalid-assert-message-literal-argument (RUF040)
 Added in 0.10.0 ·
+Category: suspicious ·
 Related issues ·
 View source
 ## What it does

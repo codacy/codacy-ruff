@@ -1,5 +1,6 @@
 # unaliased-collections-abc-set-import (PYI025)
 Added in v0.0.271 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the flake8-pyi linter.

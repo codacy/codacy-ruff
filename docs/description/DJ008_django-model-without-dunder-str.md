@@ -1,5 +1,6 @@
 # django-model-without-dunder-str (DJ008)
 Added in v0.0.246 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the flake8-django linter.

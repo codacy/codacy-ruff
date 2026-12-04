@@ -1,5 +1,6 @@
 # parenthesize-chained-operators (RUF021)
 Added in 0.8.0 ·
+Category: pedantic ·
 Related issues ·
 View source
 Fix is always available.

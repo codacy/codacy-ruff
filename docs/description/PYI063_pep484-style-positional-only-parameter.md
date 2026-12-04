@@ -1,5 +1,6 @@
 # pep484-style-positional-only-parameter (PYI063)
 Added in 0.8.0 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the flake8-pyi linter.

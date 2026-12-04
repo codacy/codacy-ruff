@@ -1,5 +1,6 @@
 # missing-section-name-colon (D416)
 Added in v0.0.74 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the pydocstyle linter.

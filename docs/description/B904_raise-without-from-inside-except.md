@@ -1,5 +1,6 @@
 # raise-without-from-inside-except (B904)
 Added in v0.0.138 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-bugbear linter.

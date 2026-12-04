@@ -1,5 +1,6 @@
 # lazy-import-immediately-resolved (TID255)
 Added in 0.17.0 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the flake8-tidy-imports linter.

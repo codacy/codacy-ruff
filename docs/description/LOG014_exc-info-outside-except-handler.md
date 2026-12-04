@@ -1,5 +1,6 @@
 # exc-info-outside-except-handler (LOG014)
 Added in 0.12.0 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-logging linter.

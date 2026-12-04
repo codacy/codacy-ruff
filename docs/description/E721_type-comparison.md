@@ -1,5 +1,6 @@
 # type-comparison (E721)
 Added in v0.0.39 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the pycodestyle linter.

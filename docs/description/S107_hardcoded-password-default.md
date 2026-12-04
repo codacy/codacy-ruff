@@ -1,5 +1,6 @@
 # hardcoded-password-default (S107)
 Added in v0.0.116 ·
+Category: security ·
 Related issues ·
 View source
 Derived from the flake8-bandit linter.

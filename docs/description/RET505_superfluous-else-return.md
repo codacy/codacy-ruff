@@ -1,5 +1,6 @@
 # superfluous-else-return (RET505)
 Added in v0.0.154 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-return linter.

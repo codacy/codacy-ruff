@@ -1,5 +1,6 @@
 # unnecessary-empty-iterable-within-deque-call (RUF037)
 Added in 0.15.0 ·
+Category: complexity ·
 Related issues ·
 View source
 Fix is sometimes available.

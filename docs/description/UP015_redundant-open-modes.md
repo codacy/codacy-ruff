@@ -1,5 +1,6 @@
 # redundant-open-modes (UP015)
 Added in v0.0.155 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the pyupgrade linter.

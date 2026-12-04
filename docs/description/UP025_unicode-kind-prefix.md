@@ -1,5 +1,6 @@
 # unicode-kind-prefix (UP025)
 Added in v0.0.201 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the pyupgrade linter.

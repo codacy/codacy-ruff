@@ -1,5 +1,6 @@
 # p-print (T203)
 Added in v0.0.57 ·
+Category: restriction ·
 Related issues ·
 View source
 Derived from the flake8-print linter.

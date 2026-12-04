@@ -1,5 +1,6 @@
 # function-call-in-dataclass-default-argument (RUF009)
 Added in v0.0.262 ·
+Category: suspicious ·
 Related issues ·
 View source
 ## What it does

@@ -1,5 +1,6 @@
 # call-date-today (DTZ011)
 Added in v0.0.188 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-datetimez linter.

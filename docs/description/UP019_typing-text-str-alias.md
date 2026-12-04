@@ -1,5 +1,6 @@
 # typing-text-str-alias (UP019)
 Added in v0.0.195 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the pyupgrade linter.

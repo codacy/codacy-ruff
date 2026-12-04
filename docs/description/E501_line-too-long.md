@@ -1,5 +1,6 @@
 # line-too-long (E501)
 Added in v0.0.18 ·
+Category: formatting ·
 Related issues ·
 View source
 Derived from the pycodestyle linter.

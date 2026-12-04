@@ -1,5 +1,6 @@
 # collapsible-else-if (PLR5501)
 Added in v0.0.253 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the Pylint linter.
@@ -29,4 +30,7 @@ def check_sign(value: int) -> None:
         print("Number is negative.")
     else:
         print("Number is zero.")
+Fix safety
+This fix is marked unsafe if the else line has a trailing comment (e.g., else:  # comment),
+since the fix deletes the comment.
 ```

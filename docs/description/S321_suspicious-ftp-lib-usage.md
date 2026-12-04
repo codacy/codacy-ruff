@@ -1,5 +1,6 @@
 # suspicious-ftp-lib-usage (S321)
 Added in v0.0.258 ·
+Category: security ·
 Related issues ·
 View source
 Derived from the flake8-bandit linter.

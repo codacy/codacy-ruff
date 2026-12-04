@@ -1,5 +1,6 @@
 # error-instead-of-exception (TRY400)
 Added in v0.0.236 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the tryceratops linter.

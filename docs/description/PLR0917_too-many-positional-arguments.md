@@ -1,5 +1,6 @@
 # too-many-positional-arguments (PLR0917)
 Added in 0.16.0 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the Pylint linter.

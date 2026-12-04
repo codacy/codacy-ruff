@@ -1,5 +1,6 @@
 # decimal-from-float-literal (RUF032)
 Added in 0.9.0 ·
+Category: suspicious ·
 Related issues ·
 View source
 Fix is always available.

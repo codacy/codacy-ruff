@@ -1,5 +1,6 @@
 # yield-from-in-async-function (PLE1700)
 Added in v0.0.271 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the Pylint linter.

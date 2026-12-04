@@ -1,5 +1,6 @@
 # unnecessary-dict-kwargs (PIE804)
 Added in v0.0.231 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the flake8-pie linter.

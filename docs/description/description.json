@@ -168,8 +168,8 @@
         "timeToFix": 5
     },
     {
-        "patternId": "ANN201_missing-return-type-undocumented-public-function",
-        "title": "missing-return-type-undocumented-public-function (ANN201)",
+        "patternId": "ANN201_missing-return-type-public-function",
+        "title": "missing-return-type-public-function (ANN201)",
         "description": "Checks that public functions and methods have return type annotations.",
         "parameters": [],
         "timeToFix": 5
@@ -387,7 +387,7 @@
     {
         "patternId": "S113_request-without-timeout",
         "title": "request-without-timeout (S113)",
-        "description": "Checks for uses of the Python requests or httpx module that omit the\ntimeout parameter.",
+        "description": "Checks for uses of the Python requests or httpx module without timeouts.",
         "parameters": [],
         "timeToFix": 5
     },
@@ -1850,7 +1850,7 @@
     {
         "patternId": "PYI024_collections-named-tuple",
         "title": "collections-named-tuple (PYI024)",
-        "description": "Checks for uses of collections.namedtuple in stub files.",
+        "description": "Checks for uses of collections.namedtuple.",
         "parameters": [],
         "timeToFix": 5
     },
@@ -1948,7 +1948,7 @@
     {
         "patternId": "PYI045_iter-method-return-iterable",
         "title": "iter-method-return-iterable (PYI045)",
-        "description": "Checks for __iter__ methods in stubs that return Iterable[T] instead\nof an Iterator[T].",
+        "description": "Checks for __iter__ methods that return Iterable[T] instead\nof an Iterator[T].",
         "parameters": [],
         "timeToFix": 5
     },
@@ -3047,7 +3047,7 @@
     {
         "patternId": "I001_unsorted-imports",
         "title": "unsorted-imports (I001)",
-        "description": "De-duplicates, groups, and sorts imports based on the provided isort settings.",
+        "description": "De-duplicates, groups, and sorts imports based on the provided isort settings.\nBy default, imports are categorized into the following sections in order:\nfuture (__future__)\nstandard-library (e.g., sys, os, json)\nthird-party (e.g., numpy, pandas)\nfirst-party (modules within the current project or package)\nlocal-folder (relative imports starting with ., e.g., from . import utils)\nWith the default settings, each section is separated by a blank line. Within a section, Ruff\ngenerally places import statements before from imports and sorts each group by module name.\nRuff defaults to two blank lines between a top-level import block and a function or class\ndefinition, and one blank line before other top-level statements. In stub files (.pyi), the\ndefault is one blank line in either case.\nSee the FAQ for more information on how Ruff determines which imports are first-party and\nfor how Ruff compares to isort more broadly.",
         "parameters": [],
         "timeToFix": 5
     },
@@ -4615,7 +4615,7 @@
     {
         "patternId": "PLR2004_magic-value-comparison",
         "title": "magic-value-comparison (PLR2004)",
-        "description": "Checks for the use of unnamed numerical constants (\"magic\") values in\ncomparisons.",
+        "description": "Checks for the use of unnamed hard-coded (\"magic\") values in comparisons.",
         "parameters": [],
         "timeToFix": 5
     },
@@ -5609,7 +5609,7 @@
     {
         "patternId": "RUF101_redirected-noqa",
         "title": "redirected-noqa (RUF101)",
-        "description": "Checks for noqa directives that use redirected rule codes.",
+        "description": "Checks for noqa directives that use redirected rule codes.\nIn preview mode, also checks for redirected rule codes and names in\nruff: ignore, ruff: file-ignore, ruff: disable, and ruff: enable comments.",
         "parameters": [],
         "timeToFix": 5
     },

@@ -1,5 +1,6 @@
 # undefined-local-with-nested-import-star-usage (F406)
 Added in v0.0.37 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the Pyflakes linter.

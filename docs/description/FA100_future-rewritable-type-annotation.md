@@ -1,5 +1,6 @@
 # future-rewritable-type-annotation (FA100)
 Added in v0.0.269 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the flake8-future-annotations linter.

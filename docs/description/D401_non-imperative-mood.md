@@ -1,5 +1,6 @@
 # non-imperative-mood (D401)
 Added in v0.0.228 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the pydocstyle linter.

@@ -1,5 +1,6 @@
 # string-dot-format-extra-positional-arguments (F523)
 Added in v0.0.139 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the Pyflakes linter.

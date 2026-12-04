@@ -1,5 +1,6 @@
 # unexpected-special-method-signature (PLE0302)
 Added in v0.0.263 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the Pylint linter.

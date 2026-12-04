@@ -1,10 +1,11 @@
 # iter-method-return-iterable (PYI045)
 Added in v0.0.271 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the flake8-pyi linter.
 ## What it does
-Checks for __iter__ methods in stubs that return Iterable[T] instead
+Checks for __iter__ methods that return Iterable[T] instead
 of an Iterator[T].
 ## Why is this bad?
 __iter__ methods should always should return an Iterator of some kind,

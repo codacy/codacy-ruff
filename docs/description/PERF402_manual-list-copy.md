@@ -1,5 +1,6 @@
 # manual-list-copy (PERF402)
 Added in v0.0.276 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the Perflint linter.

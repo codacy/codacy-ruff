@@ -1,5 +1,6 @@
 # unary-prefix-increment-decrement (B002)
 Added in v0.0.83 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the flake8-bugbear linter.

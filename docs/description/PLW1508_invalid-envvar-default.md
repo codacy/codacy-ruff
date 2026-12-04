@@ -1,5 +1,6 @@
 # invalid-envvar-default (PLW1508)
 Added in v0.0.255 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the Pylint linter.

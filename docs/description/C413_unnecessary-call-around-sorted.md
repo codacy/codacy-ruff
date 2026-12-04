@@ -1,5 +1,6 @@
 # unnecessary-call-around-sorted (C413)
 Added in v0.0.73 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the flake8-comprehensions linter.

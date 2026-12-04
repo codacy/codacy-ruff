@@ -1,5 +1,6 @@
 # super-call-with-parameters (UP008)
 Added in v0.0.155 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the pyupgrade linter.

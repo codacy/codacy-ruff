@@ -1,5 +1,6 @@
 # missing-maxsplit-arg (PLC0207)
 Added in 0.15.0 ·
+Category: performance ·
 Related issues ·
 View source
 Derived from the Pylint linter.

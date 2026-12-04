@@ -1,5 +1,6 @@
 # fast-api-redundant-response-model (FAST001)
 Added in 0.8.0 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the FastAPI linter.

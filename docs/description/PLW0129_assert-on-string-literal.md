@@ -1,5 +1,6 @@
 # assert-on-string-literal (PLW0129)
 Added in v0.0.258 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the Pylint linter.

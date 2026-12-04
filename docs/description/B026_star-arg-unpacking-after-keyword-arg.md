@@ -1,5 +1,6 @@
 # star-arg-unpacking-after-keyword-arg (B026)
 Added in v0.0.109 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-bugbear linter.

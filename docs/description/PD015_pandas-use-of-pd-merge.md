@@ -1,5 +1,6 @@
 # pandas-use-of-pd-merge (PD015)
 Added in v0.0.188 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the pandas-vet linter.

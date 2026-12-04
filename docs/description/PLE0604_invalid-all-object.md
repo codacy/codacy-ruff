@@ -1,5 +1,6 @@
 # invalid-all-object (PLE0604)
 Added in v0.0.237 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the Pylint linter.

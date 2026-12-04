@@ -1,5 +1,6 @@
 # invalid-pathlib-with-suffix (PTH210)
 Added in 0.10.0 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the flake8-use-pathlib linter.

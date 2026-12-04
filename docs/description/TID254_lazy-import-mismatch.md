@@ -1,5 +1,6 @@
 # lazy-import-mismatch (TID254)
 Added in 0.17.0 ·
+Category: restriction ·
 Related issues ·
 View source
 Derived from the flake8-tidy-imports linter.

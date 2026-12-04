@@ -1,5 +1,6 @@
 # async-busy-wait (ASYNC110)
 Added in 0.5.0 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-async linter.

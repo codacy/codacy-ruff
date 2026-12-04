@@ -1,5 +1,6 @@
 # unused-unpacked-variable (RUF059)
 Added in 0.13.0 ·
+Category: suspicious ·
 Related issues ·
 View source
 Fix is sometimes available.

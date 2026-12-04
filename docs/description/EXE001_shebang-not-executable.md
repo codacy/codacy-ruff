@@ -1,5 +1,6 @@
 # shebang-not-executable (EXE001)
 Added in v0.0.233 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-executable linter.

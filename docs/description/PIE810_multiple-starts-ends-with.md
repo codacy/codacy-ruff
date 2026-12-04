@@ -1,5 +1,6 @@
 # multiple-starts-ends-with (PIE810)
 Added in v0.0.243 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the flake8-pie linter.

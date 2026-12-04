@@ -1,5 +1,6 @@
 # unrecognized-platform-check (PYI007)
 Added in v0.0.246 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-pyi linter.

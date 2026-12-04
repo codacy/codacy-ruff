@@ -1,5 +1,6 @@
 # blank-line-with-whitespace (W293)
 Added in v0.0.253 ·
+Category: formatting ·
 Related issues ·
 View source
 Derived from the pycodestyle linter.

@@ -1,5 +1,6 @@
 # outdated-version-block (UP036)
 Added in v0.0.240 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the pyupgrade linter.

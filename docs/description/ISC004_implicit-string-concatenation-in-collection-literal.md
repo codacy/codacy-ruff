@@ -1,5 +1,6 @@
 # implicit-string-concatenation-in-collection-literal (ISC004)
 Added in 0.16.0 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-implicit-str-concat linter.

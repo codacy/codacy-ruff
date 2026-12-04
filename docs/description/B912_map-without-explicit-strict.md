@@ -1,5 +1,6 @@
 # map-without-explicit-strict (B912)
 Added in 0.15.0 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-bugbear linter.

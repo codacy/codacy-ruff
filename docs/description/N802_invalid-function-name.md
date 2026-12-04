@@ -1,5 +1,6 @@
 # invalid-function-name (N802)
 Added in v0.0.77 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the pep8-naming linter.

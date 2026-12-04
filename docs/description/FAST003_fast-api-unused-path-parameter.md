@@ -1,5 +1,6 @@
 # fast-api-unused-path-parameter (FAST003)
 Added in 0.10.0 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the FastAPI linter.

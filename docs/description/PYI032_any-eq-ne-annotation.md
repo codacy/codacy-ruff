@@ -1,5 +1,6 @@
 # any-eq-ne-annotation (PYI032)
 Added in v0.0.271 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the flake8-pyi linter.

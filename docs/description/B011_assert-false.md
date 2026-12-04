@@ -1,5 +1,6 @@
 # assert-false (B011)
 Added in v0.0.67 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-bugbear linter.

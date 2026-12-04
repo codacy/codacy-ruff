@@ -1,5 +1,6 @@
 # empty-comment (PLR2044)
 Added in 0.5.0 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the Pylint linter.

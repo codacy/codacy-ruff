@@ -1,5 +1,6 @@
 # open-file-with-context-handler (SIM115)
 Added in v0.0.219 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-simplify linter.

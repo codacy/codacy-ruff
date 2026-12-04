@@ -1,5 +1,6 @@
 # unnecessary-collection-call (C408)
 Added in v0.0.61 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the flake8-comprehensions linter.

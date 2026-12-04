@@ -1,5 +1,6 @@
 # convert-typed-dict-functional-to-class (UP013)
 Added in v0.0.155 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the pyupgrade linter.

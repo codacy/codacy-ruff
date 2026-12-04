@@ -1,5 +1,6 @@
 # uncapitalized-environment-variables (SIM112)
 Added in v0.0.218 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-simplify linter.

@@ -1,5 +1,6 @@
 # zip-without-explicit-strict (B905)
 Added in v0.0.167 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-bugbear linter.

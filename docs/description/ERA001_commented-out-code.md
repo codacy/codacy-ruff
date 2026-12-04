@@ -1,5 +1,6 @@
 # commented-out-code (ERA001)
 Added in v0.0.145 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the eradicate linter.

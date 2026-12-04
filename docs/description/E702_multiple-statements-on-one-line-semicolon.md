@@ -1,5 +1,6 @@
 # multiple-statements-on-one-line-semicolon (E702)
 Added in v0.0.245 ·
+Category: formatting ·
 Related issues ·
 View source
 Derived from the pycodestyle linter.

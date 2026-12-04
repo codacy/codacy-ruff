@@ -1,5 +1,6 @@
 # django-unordered-body-content-in-model (DJ012)
 Added in v0.0.258 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the flake8-django linter.

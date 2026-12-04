@@ -1,5 +1,6 @@
 # quoted-annotation (UP037)
 Added in v0.0.242 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the pyupgrade linter.

@@ -1,5 +1,6 @@
 # shebang-missing-python (EXE003)
 Added in v0.0.229 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-executable linter.

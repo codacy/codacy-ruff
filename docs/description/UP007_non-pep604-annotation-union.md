@@ -1,5 +1,6 @@
 # non-pep604-annotation-union (UP007)
 Added in v0.0.155 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the pyupgrade linter.

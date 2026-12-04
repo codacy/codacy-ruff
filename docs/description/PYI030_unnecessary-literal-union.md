@@ -1,5 +1,6 @@
 # unnecessary-literal-union (PYI030)
 Added in v0.0.278 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the flake8-pyi linter.

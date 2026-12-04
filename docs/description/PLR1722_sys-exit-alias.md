@@ -1,5 +1,6 @@
 # sys-exit-alias (PLR1722)
 Added in v0.0.156 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the Pylint linter.

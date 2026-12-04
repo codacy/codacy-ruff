@@ -1,5 +1,6 @@
 # f-string-missing-placeholders (F541)
 Added in v0.0.18 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the Pyflakes linter.

@@ -1,5 +1,6 @@
 # exception-without-exc-info (LOG007)
 Added in v0.2.0 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-logging linter.

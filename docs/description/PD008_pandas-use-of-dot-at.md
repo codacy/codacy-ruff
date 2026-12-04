@@ -1,5 +1,6 @@
 # pandas-use-of-dot-at (PD008)
 Added in v0.0.188 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the pandas-vet linter.

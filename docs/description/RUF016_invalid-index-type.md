@@ -1,5 +1,6 @@
 # invalid-index-type (RUF016)
 Added in v0.0.278 ·
+Category: correctness ·
 Related issues ·
 View source
 ## What it does

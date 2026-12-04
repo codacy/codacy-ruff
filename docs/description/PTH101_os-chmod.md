@@ -1,5 +1,6 @@
 # os-chmod (PTH101)
 Added in v0.0.231 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-use-pathlib linter.

@@ -1,5 +1,6 @@
 # mutable-fromkeys-value (RUF024)
 Added in 0.5.0 ·
+Category: suspicious ·
 Related issues ·
 View source
 Fix is always available.

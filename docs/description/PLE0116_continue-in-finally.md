@@ -1,5 +1,6 @@
 # continue-in-finally (PLE0116)
 Added in v0.0.257 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the Pylint linter.

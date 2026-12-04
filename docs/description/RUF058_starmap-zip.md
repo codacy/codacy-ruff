@@ -1,5 +1,6 @@
 # starmap-zip (RUF058)
 Added in 0.12.0 ·
+Category: complexity ·
 Related issues ·
 View source
 Fix is sometimes available.

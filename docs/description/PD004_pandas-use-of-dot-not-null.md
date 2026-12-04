@@ -1,5 +1,6 @@
 # pandas-use-of-dot-not-null (PD004)
 Added in v0.0.188 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the pandas-vet linter.

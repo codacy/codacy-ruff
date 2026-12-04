@@ -1,5 +1,6 @@
 # unnecessary-list-cast (PERF101)
 Added in v0.0.276 ·
+Category: performance ·
 Related issues ·
 View source
 Derived from the Perflint linter.

@@ -1,5 +1,6 @@
 # named-expr-without-context (PLW0131)
 Added in v0.0.270 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the Pylint linter.

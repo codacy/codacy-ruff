@@ -1,5 +1,6 @@
 # undocumented-warn (LOG009)
 Added in v0.2.0 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-logging linter.

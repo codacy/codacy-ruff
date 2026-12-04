@@ -1,5 +1,6 @@
 # missing-type-function-argument (ANN001)
 Added in v0.0.105 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-annotations linter.

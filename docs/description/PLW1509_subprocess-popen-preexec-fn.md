@@ -1,5 +1,6 @@
 # subprocess-popen-preexec-fn (PLW1509)
 Added in v0.0.281 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the Pylint linter.
