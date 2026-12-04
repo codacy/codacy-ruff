@@ -1,5 +1,6 @@
 # return-in-init (PLE0101)
 Added in v0.0.248 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the Pylint linter.

@@ -1,5 +1,6 @@
 # percent-format-missing-argument (F505)
 Added in v0.0.142 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the Pyflakes linter.

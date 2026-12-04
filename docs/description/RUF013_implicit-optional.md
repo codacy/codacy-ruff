@@ -1,5 +1,6 @@
 # implicit-optional (RUF013)
 Added in v0.0.273 ·
+Category: suspicious ·
 Related issues ·
 View source
 Fix is sometimes available.

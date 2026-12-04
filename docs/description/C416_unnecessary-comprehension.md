@@ -1,5 +1,6 @@
 # unnecessary-comprehension (C416)
 Added in v0.0.73 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-comprehensions linter.

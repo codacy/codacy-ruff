@@ -1,5 +1,6 @@
 # call-datetime-utcnow (DTZ003)
 Added in v0.0.188 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-datetimez linter.

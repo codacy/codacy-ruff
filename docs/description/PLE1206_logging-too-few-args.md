@@ -1,5 +1,6 @@
 # logging-too-few-args (PLE1206)
 Added in v0.0.252 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the Pylint linter.

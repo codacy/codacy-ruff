@@ -1,5 +1,6 @@
 # unrecognized-version-info-check (PYI003)
 Added in v0.0.276 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-pyi linter.

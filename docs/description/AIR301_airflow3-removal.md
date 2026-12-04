@@ -1,5 +1,6 @@
 # airflow3-removal (AIR301)
 Added in 0.13.0 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the Airflow linter.

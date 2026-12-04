@@ -1,5 +1,6 @@
 # re-sub-positional-args (B034)
 Added in v0.0.278 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-bugbear linter.

@@ -1,5 +1,6 @@
 # undocumented-public-package (D104)
 Added in v0.0.70 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the pydocstyle linter.

@@ -1,5 +1,6 @@
 # unnecessary-placeholder (PIE790)
 Added in v0.0.208 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the flake8-pie linter.

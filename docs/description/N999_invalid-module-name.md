@@ -1,5 +1,6 @@
 # invalid-module-name (N999)
 Added in v0.0.248 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the pep8-naming linter.

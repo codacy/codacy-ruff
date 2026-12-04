@@ -1,5 +1,6 @@
 # multi-value-repeated-key-variable (F602)
 Added in v0.0.30 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the Pyflakes linter.

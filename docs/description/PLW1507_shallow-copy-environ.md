@@ -1,5 +1,6 @@
 # shallow-copy-environ (PLW1507)
 Added in 0.10.0 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the Pylint linter.

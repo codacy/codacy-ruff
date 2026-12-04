@@ -1,5 +1,6 @@
 # unused-private-protocol (PYI046)
 Added in v0.0.281 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-pyi linter.

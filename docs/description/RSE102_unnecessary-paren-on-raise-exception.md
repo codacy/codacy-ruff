@@ -1,5 +1,6 @@
 # unnecessary-paren-on-raise-exception (RSE102)
 Added in v0.0.239 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-raise linter.

@@ -1,5 +1,6 @@
 # datetime-timezone-utc (UP017)
 Added in v0.0.192 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the pyupgrade linter.

@@ -1,5 +1,6 @@
 # blanket-type-ignore (PGH003)
 Added in v0.0.187 ·
+Category: restriction ·
 Related issues ·
 View source
 Derived from the pygrep-hooks linter.

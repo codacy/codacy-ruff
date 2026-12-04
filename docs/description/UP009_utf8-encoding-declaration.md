@@ -1,5 +1,6 @@
 # utf8-encoding-declaration (UP009)
 Added in v0.0.155 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the pyupgrade linter.

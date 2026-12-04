@@ -1,5 +1,6 @@
 # global-variable-not-assigned (PLW0602)
 Added in v0.0.174 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the Pylint linter.

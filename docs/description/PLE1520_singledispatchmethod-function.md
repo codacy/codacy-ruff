@@ -1,5 +1,6 @@
 # singledispatchmethod-function (PLE1520)
 Added in 0.6.0 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the Pylint linter.

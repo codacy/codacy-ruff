@@ -1,5 +1,6 @@
 # duplicate-entry-in-dunder-all (RUF068)
 Added in 0.16.0 ·
+Category: correctness ·
 Related issues ·
 View source
 Fix is sometimes available.

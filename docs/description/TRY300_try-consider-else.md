@@ -1,5 +1,6 @@
 # try-consider-else (TRY300)
 Added in v0.0.229 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the tryceratops linter.

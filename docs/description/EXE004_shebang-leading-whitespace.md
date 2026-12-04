@@ -1,5 +1,6 @@
 # shebang-leading-whitespace (EXE004)
 Added in v0.0.229 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the flake8-executable linter.

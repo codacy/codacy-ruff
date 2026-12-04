@@ -1,5 +1,6 @@
 # flask-debug-true (S201)
 Added in v0.2.0 ·
+Category: security ·
 Related issues ·
 View source
 Derived from the flake8-bandit linter.

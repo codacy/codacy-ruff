@@ -1,5 +1,6 @@
 # self-assigning-variable (PLW0127)
 Added in v0.0.281 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the Pylint linter.

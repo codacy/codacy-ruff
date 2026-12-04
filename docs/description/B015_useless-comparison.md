@@ -1,5 +1,6 @@
 # useless-comparison (B015)
 Added in v0.0.102 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the flake8-bugbear linter.

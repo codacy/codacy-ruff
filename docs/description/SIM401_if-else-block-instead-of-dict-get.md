@@ -1,5 +1,6 @@
 # if-else-block-instead-of-dict-get (SIM401)
 Added in v0.0.219 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the flake8-simplify linter.

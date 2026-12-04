@@ -1,5 +1,6 @@
 # unnecessary-spread (PIE800)
 Added in v0.0.231 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the flake8-pie linter.

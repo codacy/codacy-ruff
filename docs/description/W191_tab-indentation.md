@@ -1,5 +1,6 @@
 # tab-indentation (W191)
 Added in v0.0.254 ·
+Category: formatting ·
 Related issues ·
 View source
 Derived from the pycodestyle linter.

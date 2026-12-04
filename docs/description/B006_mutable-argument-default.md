@@ -1,5 +1,6 @@
 # mutable-argument-default (B006)
 Added in v0.0.92 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-bugbear linter.

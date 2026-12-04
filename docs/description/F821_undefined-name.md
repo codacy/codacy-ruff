@@ -1,5 +1,6 @@
 # undefined-name (F821)
 Added in v0.0.20 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the Pyflakes linter.

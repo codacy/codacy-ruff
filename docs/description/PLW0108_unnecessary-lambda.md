@@ -1,5 +1,6 @@
 # unnecessary-lambda (PLW0108)
 Added in 0.15.0 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the Pylint linter.

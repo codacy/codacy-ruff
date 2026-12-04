@@ -1,5 +1,6 @@
 # duplicate-handler-exception (B014)
 Added in v0.0.67 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the flake8-bugbear linter.
@@ -16,13 +17,13 @@ ValueError).
 ```
 try:
     ...
-except (Exception, ValueError):  # `Exception` includes `ValueError`.
+except (ValueError, ValueError):
     ...
 ```
 ## Use instead:
 ```
 try:
     ...
-except Exception:
+except ValueError:
     ...
 ```

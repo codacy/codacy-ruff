@@ -1,5 +1,6 @@
 # log-exception-outside-except-handler (LOG004)
 Added in 0.16.0 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-logging linter.

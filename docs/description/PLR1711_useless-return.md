@@ -1,5 +1,6 @@
 # useless-return (PLR1711)
 Added in v0.0.257 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the Pylint linter.
@@ -20,4 +21,8 @@ def f():
 ```
 def f():
     print(5)
+Fix safety
+A trailing comment on the same line as the return statement is preserved.
+The fix is marked as unsafe if it would delete any other comments, such as
+comments inside a parenthesized return value.
 ```

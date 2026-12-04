@@ -1,5 +1,6 @@
 # class-with-mixed-type-vars (RUF053)
 Added in 0.12.0 ·
+Category: correctness ·
 Related issues ·
 View source
 Fix is sometimes available.

@@ -1,5 +1,6 @@
 # undefined-local-with-import-star-usage (F405)
 Added in v0.0.44 ·
+Category: restriction ·
 Related issues ·
 View source
 Derived from the Pyflakes linter.

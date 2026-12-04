@@ -1,5 +1,6 @@
 # invalid-str-return-type (PLE0307)
 Added in v0.0.271 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the Pylint linter.

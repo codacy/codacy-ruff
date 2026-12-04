@@ -1,5 +1,6 @@
 # if-tuple (F634)
 Added in v0.0.18 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the Pyflakes linter.

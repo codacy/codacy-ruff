@@ -1,5 +1,6 @@
 # too-many-arguments (PLR0913)
 Added in v0.0.238 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the Pylint linter.

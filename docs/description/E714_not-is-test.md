@@ -1,5 +1,6 @@
 # not-is-test (E714)
 Added in v0.0.28 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the pycodestyle linter.

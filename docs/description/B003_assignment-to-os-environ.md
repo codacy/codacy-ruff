@@ -1,5 +1,6 @@
 # assignment-to-os-environ (B003)
 Added in v0.0.102 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-bugbear linter.

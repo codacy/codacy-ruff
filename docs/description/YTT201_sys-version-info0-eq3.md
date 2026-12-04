@@ -1,5 +1,6 @@
 # sys-version-info0-eq3 (YTT201)
 Added in v0.0.113 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-2020 linter.

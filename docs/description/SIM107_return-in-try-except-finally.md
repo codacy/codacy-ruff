@@ -1,5 +1,6 @@
 # return-in-try-except-finally (SIM107)
 Added in v0.0.211 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the flake8-simplify linter.

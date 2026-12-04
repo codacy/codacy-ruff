@@ -1,5 +1,6 @@
 # strip-with-multi-characters (B005)
 Added in v0.0.106 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the flake8-bugbear linter.
@@ -30,4 +31,8 @@ mistake.
 ## Use instead:
 ```
 "text.txt".removesuffix(".txt")  # "text"
+Preview
+In preview, the diagnostic message reflects the actual method name
+(.strip(), .lstrip(), or .rstrip()), and the diagnostic range covers
+the method call rather than the entire expression.
 ```

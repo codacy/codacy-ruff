@@ -1,5 +1,6 @@
 # late-future-import (F404)
 Added in v0.0.34 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the Pyflakes linter.

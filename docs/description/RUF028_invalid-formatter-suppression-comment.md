@@ -1,5 +1,6 @@
 # invalid-formatter-suppression-comment (RUF028)
 Added in 0.12.0 ·
+Category: suspicious ·
 Related issues ·
 View source
 Fix is always available.

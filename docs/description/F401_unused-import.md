@@ -1,5 +1,6 @@
 # unused-import (F401)
 Added in v0.0.18 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the Pyflakes linter.

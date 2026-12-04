@@ -1,5 +1,6 @@
 # custom-type-var-for-self (PYI019)
 Added in v0.0.283 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the flake8-pyi linter.

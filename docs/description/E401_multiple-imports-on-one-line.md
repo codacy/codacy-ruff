@@ -1,5 +1,6 @@
 # multiple-imports-on-one-line (E401)
 Added in v0.0.191 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the pycodestyle linter.

@@ -1,5 +1,6 @@
 # f-string-missing-placeholders (F541)
 Added in v0.0.18 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the Pyflakes linter.
@@ -36,4 +37,6 @@ For example:
     f" World!"
 )
 See #10885 for more.
+Fix safety
+The fix is marked unsafe when it would create a docstring.
 ```

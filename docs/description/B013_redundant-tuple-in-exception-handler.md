@@ -1,5 +1,6 @@
 # redundant-tuple-in-exception-handler (B013)
 Added in v0.0.89 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the flake8-bugbear linter.

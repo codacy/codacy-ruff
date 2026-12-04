@@ -1,5 +1,6 @@
 # useless-class-metaclass-type (UP050)
 Added in 0.13.0 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the pyupgrade linter.

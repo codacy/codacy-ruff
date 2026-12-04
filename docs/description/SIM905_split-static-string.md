@@ -1,5 +1,6 @@
 # split-static-string (SIM905)
 Added in 0.10.0 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the flake8-simplify linter.

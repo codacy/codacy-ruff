@@ -1,5 +1,6 @@
 # trailing-comma-on-bare-tuple (COM818)
 Added in v0.0.223 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-commas linter.

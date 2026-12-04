@@ -1,5 +1,6 @@
 # non-pep695-type-alias (UP040)
 Added in v0.0.283 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the pyupgrade linter.
@@ -12,10 +13,6 @@ The type keyword was introduced in Python 3.12 by PEP 695 for defining
 type aliases. The type keyword is easier to read and provides cleaner
 support for generics.
 Known problems
-PEP 695 uses inferred variance for type parameters, instead of the
-covariant and contravariant keywords used by TypeVar variables. As
-such, rewriting a type alias using a PEP-695 type statement may change
-the variance of the alias's type parameters.
 Unlike type aliases that use simple assignments, definitions created using
 PEP 695 type statements cannot be used as drop-in replacements at
 runtime for the value on the right-hand side of the statement. This means
@@ -37,8 +34,8 @@ from annotated_types import Gt
 type ListOfInt = list[int]
 type PositiveInt = Annotated[int, Gt(0)]
 Fix safety
-This fix is always marked unsafe because it can change runtime behavior and type-checking
-semantics, as described above. It may also remove comments.
+This fix is always marked unsafe because it can change runtime behavior, as described above.
+It may also remove comments.
 The rule also cannot inspect type variables defined in another module. For TypeAlias
 annotations, this means the fix may fail to convert legacy type variables to type parameters,
 producing code that will be rejected by type checkers. For TypeAliasType, legacy type

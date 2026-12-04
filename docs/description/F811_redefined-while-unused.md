@@ -1,5 +1,6 @@
 # redefined-while-unused (F811)
 Added in v0.0.171 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the Pyflakes linter.

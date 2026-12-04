@@ -1,5 +1,6 @@
 # string-dot-format-mixing-automatic (F525)
 Added in v0.0.139 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the Pyflakes linter.

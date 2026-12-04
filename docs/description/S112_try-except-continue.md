@@ -1,5 +1,6 @@
 # try-except-continue (S112)
 Added in v0.0.245 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-bandit linter.

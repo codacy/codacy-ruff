@@ -1,5 +1,6 @@
 # non-octal-permissions (RUF064)
 Added in 0.15.0 ·
+Category: suspicious ·
 Related issues ·
 View source
 Fix is sometimes available.

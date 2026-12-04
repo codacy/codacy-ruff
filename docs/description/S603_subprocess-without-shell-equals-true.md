@@ -1,5 +1,6 @@
 # subprocess-without-shell-equals-true (S603)
 Added in v0.0.262 ·
+Category: security ·
 Related issues ·
 View source
 Derived from the flake8-bandit linter.

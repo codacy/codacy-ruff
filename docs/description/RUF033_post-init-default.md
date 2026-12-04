@@ -1,5 +1,6 @@
 # post-init-default (RUF033)
 Added in 0.9.0 ·
+Category: suspicious ·
 Related issues ·
 View source
 Fix is sometimes available.

@@ -1,5 +1,6 @@
 # unused-noqa (RUF100)
 Added in v0.0.155 ·
+Category: suspicious ·
 Related issues ·
 View source
 Fix is always available.

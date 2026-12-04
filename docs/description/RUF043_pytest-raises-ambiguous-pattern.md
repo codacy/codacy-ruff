@@ -1,5 +1,6 @@
 # pytest-raises-ambiguous-pattern (RUF043)
 Added in 0.13.0 ·
+Category: style ·
 Related issues ·
 View source
 ## What it does

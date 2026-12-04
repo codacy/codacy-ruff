@@ -1,5 +1,6 @@
 # doc-line-too-long (W505)
 Added in v0.0.219 ·
+Category: formatting ·
 Related issues ·
 View source
 Derived from the pycodestyle linter.

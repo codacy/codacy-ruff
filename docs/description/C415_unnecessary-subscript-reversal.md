@@ -1,5 +1,6 @@
 # unnecessary-subscript-reversal (C415)
 Added in v0.0.64 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the flake8-comprehensions linter.

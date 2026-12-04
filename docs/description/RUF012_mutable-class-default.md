@@ -1,5 +1,6 @@
 # mutable-class-default (RUF012)
 Added in v0.0.273 ·
+Category: suspicious ·
 Related issues ·
 View source
 ## What it does

@@ -1,5 +1,6 @@
 # str-or-repr-defined-in-stub (PYI029)
 Added in v0.0.271 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the flake8-pyi linter.

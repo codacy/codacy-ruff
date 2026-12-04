@@ -1,5 +1,6 @@
 # redefined-loop-name (PLW2901)
 Added in v0.0.252 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the Pylint linter.

@@ -1,5 +1,6 @@
 # unnecessary-dict-index-lookup (PLR1733)
 Added in 0.12.0 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the Pylint linter.

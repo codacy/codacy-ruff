@@ -1,5 +1,6 @@
 # regex-flag-alias (FURB167)
 Added in 0.5.0 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the refurb linter.

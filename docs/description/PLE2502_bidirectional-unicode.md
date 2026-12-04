@@ -1,5 +1,6 @@
 # bidirectional-unicode (PLE2502)
 Added in v0.0.244 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the Pylint linter.

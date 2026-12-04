@@ -1,5 +1,6 @@
 # function-call-in-default-argument (B008)
 Added in v0.0.102 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-bugbear linter.
@@ -11,7 +12,7 @@ once, at definition time. The returned value will then be reused by all
 calls to the function, which can lead to unexpected behaviour.
 Parameters with immutable type annotations will be ignored by this rule.
 Those whose default arguments are NewType calls where the original type
-is immutable are also ignored.
+is immutable are also ignored, as are instantiations of frozen dataclasses.
 Calls and types outside of the standard library can be marked as an exception
 to this rule with the lint.flake8-bugbear.extend-immutable-calls configuration option.
 ## Example

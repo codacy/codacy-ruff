@@ -1,5 +1,6 @@
 # mismatched-section-underline-length (D409)
 Added in v0.0.71 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the pydocstyle linter.

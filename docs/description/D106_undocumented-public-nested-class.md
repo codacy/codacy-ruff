@@ -1,5 +1,6 @@
 # undocumented-public-nested-class (D106)
 Added in v0.0.70 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the pydocstyle linter.

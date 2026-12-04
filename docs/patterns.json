@@ -1,6 +1,6 @@
 {
     "name": "ruff",
-    "version": "0.16.8",
+    "version": "0.17.6",
     "patterns": [
         {
             "patternId": "AIR001_airflow-variable-name-task-id-mismatch",
@@ -171,7 +171,7 @@
             "enabled": false
         },
         {
-            "patternId": "ANN201_missing-return-type-undocumented-public-function",
+            "patternId": "ANN201_missing-return-type-public-function",
             "level": "Warning",
             "category": "Documentation",
             "parameters": [],
@@ -323,7 +323,7 @@
             "category": "Security",
             "scanType": "SAST",
             "parameters": [],
-            "enabled": true
+            "enabled": false
         },
         {
             "patternId": "S102_exec-builtin",
@@ -2694,6 +2694,20 @@
         },
         {
             "patternId": "TID253_banned-module-level-imports",
+            "level": "Warning",
+            "category": "BestPractice",
+            "parameters": [],
+            "enabled": false
+        },
+        {
+            "patternId": "TID254_lazy-import-mismatch",
+            "level": "Warning",
+            "category": "BestPractice",
+            "parameters": [],
+            "enabled": false
+        },
+        {
+            "patternId": "TID255_lazy-import-immediately-resolved",
             "level": "Warning",
             "category": "BestPractice",
             "parameters": [],
@@ -5637,6 +5651,13 @@
         },
         {
             "patternId": "RUF068_duplicate-entry-in-dunder-all",
+            "level": "Error",
+            "category": "BestPractice",
+            "parameters": [],
+            "enabled": false
+        },
+        {
+            "patternId": "RUF071_os-path-commonprefix",
             "level": "Error",
             "category": "BestPractice",
             "parameters": [],

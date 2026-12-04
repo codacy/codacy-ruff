@@ -1,5 +1,6 @@
 # assert-raises-exception (B017)
 Added in v0.0.83 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-bugbear linter.

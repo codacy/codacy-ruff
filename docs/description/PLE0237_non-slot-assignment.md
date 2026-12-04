@@ -1,5 +1,6 @@
 # non-slot-assignment (PLE0237)
 Added in v0.1.15 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the Pylint linter.

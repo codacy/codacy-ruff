@@ -1,5 +1,6 @@
 # airflow3-suggested-to-move-to-provider (AIR312)
 Added in 0.13.0 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the Airflow linter.

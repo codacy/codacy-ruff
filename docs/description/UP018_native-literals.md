@@ -1,5 +1,6 @@
 # native-literals (UP018)
 Added in v0.0.193 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the pyupgrade linter.

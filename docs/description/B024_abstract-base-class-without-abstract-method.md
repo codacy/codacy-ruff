@@ -1,5 +1,6 @@
 # abstract-base-class-without-abstract-method (B024)
 Added in v0.0.118 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-bugbear linter.

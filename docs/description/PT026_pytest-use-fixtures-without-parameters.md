@@ -1,5 +1,6 @@
 # pytest-use-fixtures-without-parameters (PT026)
 Added in v0.0.208 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the flake8-pytest-style linter.

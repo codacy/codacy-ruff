@@ -1,5 +1,6 @@
 # bare-except (E722)
 Added in v0.0.36 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the pycodestyle linter.

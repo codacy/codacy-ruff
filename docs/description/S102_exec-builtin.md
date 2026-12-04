@@ -1,5 +1,6 @@
 # exec-builtin (S102)
 Added in v0.0.116 ·
+Category: security ·
 Related issues ·
 View source
 Derived from the flake8-bandit linter.

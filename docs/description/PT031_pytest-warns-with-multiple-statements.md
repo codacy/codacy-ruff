@@ -1,5 +1,6 @@
 # pytest-warns-with-multiple-statements (PT031)
 Added in 0.12.0 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-pytest-style linter.

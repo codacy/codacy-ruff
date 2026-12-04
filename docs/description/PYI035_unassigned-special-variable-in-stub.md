@@ -1,5 +1,6 @@
 # unassigned-special-variable-in-stub (PYI035)
 Added in v0.0.271 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the flake8-pyi linter.

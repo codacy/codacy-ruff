@@ -1,5 +1,6 @@
 # pytest-unnecessary-asyncio-mark-on-fixture (PT024)
 Added in v0.0.208 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the flake8-pytest-style linter.

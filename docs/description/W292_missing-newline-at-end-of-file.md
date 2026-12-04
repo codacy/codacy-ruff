@@ -1,5 +1,6 @@
 # missing-newline-at-end-of-file (W292)
 Added in v0.0.61 ·
+Category: formatting ·
 Related issues ·
 View source
 Derived from the pycodestyle linter.

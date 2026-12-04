@@ -1,5 +1,6 @@
 # printf-string-formatting (UP031)
 Added in v0.0.229 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the pyupgrade linter.

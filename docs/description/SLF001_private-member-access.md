@@ -1,5 +1,6 @@
 # private-member-access (SLF001)
 Added in v0.0.240 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-self linter.

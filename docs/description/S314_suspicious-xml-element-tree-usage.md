@@ -1,5 +1,6 @@
 # suspicious-xml-element-tree-usage (S314)
 Added in v0.0.258 ·
+Category: security ·
 Related issues ·
 View source
 Derived from the flake8-bandit linter.

@@ -1,5 +1,6 @@
 # django-nullable-model-string-field (DJ001)
 Added in v0.0.246 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-django linter.

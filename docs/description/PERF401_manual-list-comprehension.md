@@ -1,5 +1,6 @@
 # manual-list-comprehension (PERF401)
 Added in v0.0.276 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the Perflint linter.

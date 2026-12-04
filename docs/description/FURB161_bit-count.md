@@ -1,5 +1,6 @@
 # bit-count (FURB161)
 Added in 0.5.0 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the refurb linter.

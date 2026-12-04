@@ -1,5 +1,6 @@
 # jump-statement-in-finally (B012)
 Added in v0.0.116 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-bugbear linter.

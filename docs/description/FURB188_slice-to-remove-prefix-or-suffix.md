@@ -1,5 +1,6 @@
 # slice-to-remove-prefix-or-suffix (FURB188)
 Added in 0.9.0 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the refurb linter.

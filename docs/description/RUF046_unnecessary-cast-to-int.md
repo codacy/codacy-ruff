@@ -1,5 +1,6 @@
 # unnecessary-cast-to-int (RUF046)
 Added in 0.10.0 ·
+Category: complexity ·
 Related issues ·
 View source
 Fix is always available.

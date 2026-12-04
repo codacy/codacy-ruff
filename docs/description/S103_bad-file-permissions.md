@@ -1,5 +1,6 @@
 # bad-file-permissions (S103)
 Added in v0.0.211 ·
+Category: security ·
 Related issues ·
 View source
 Derived from the flake8-bandit linter.

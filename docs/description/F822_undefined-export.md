@@ -1,5 +1,6 @@
 # undefined-export (F822)
 Added in v0.0.25 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the Pyflakes linter.

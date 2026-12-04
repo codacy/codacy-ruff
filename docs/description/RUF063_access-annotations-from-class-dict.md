@@ -1,5 +1,6 @@
 # access-annotations-from-class-dict (RUF063)
 Added in 0.16.0 ·
+Category: suspicious ·
 Related issues ·
 View source
 ## What it does

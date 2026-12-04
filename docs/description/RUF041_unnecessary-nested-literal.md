@@ -1,5 +1,6 @@
 # unnecessary-nested-literal (RUF041)
 Added in 0.10.0 ·
+Category: style ·
 Related issues ·
 View source
 Fix is always available.

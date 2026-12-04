@@ -1,5 +1,6 @@
 # airflow3-incompatible-function-signature (AIR303)
 Added in 0.16.0 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the Airflow linter.

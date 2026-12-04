@@ -1,5 +1,6 @@
 # triple-single-quotes (D300)
 Added in v0.0.69 ·
+Category: formatting ·
 Related issues ·
 View source
 Derived from the pydocstyle linter.

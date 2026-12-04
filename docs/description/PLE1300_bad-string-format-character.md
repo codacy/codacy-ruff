@@ -1,5 +1,6 @@
 # bad-string-format-character (PLE1300)
 Added in v0.0.283 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the Pylint linter.

@@ -1,5 +1,6 @@
 # wrong-tuple-length-version-comparison (PYI005)
 Added in v0.0.276 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-pyi linter.

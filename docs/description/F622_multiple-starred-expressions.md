@@ -1,5 +1,6 @@
 # multiple-starred-expressions (F622)
 Added in v0.0.32 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the Pyflakes linter.

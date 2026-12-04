@@ -1,5 +1,6 @@
 # undocumented-public-module (D100)
 Added in v0.0.70 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the pydocstyle linter.

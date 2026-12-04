@@ -1,5 +1,6 @@
 # constant-imported-as-non-constant (N811)
 Added in v0.0.82 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the pep8-naming linter.

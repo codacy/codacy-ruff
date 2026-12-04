@@ -1,5 +1,6 @@
 # except-with-non-exception-classes (B030)
 Added in v0.0.255 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the flake8-bugbear linter.

@@ -1,5 +1,6 @@
 # cached-instance-method (B019)
 Added in v0.0.114 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-bugbear linter.

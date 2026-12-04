@@ -1,5 +1,6 @@
 # type-of-primitive (UP003)
 Added in v0.0.155 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the pyupgrade linter.

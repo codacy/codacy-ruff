@@ -1,5 +1,6 @@
 # unnecessary-iterable-allocation-for-first-element (RUF015)
 Added in v0.0.278 ·
+Category: performance ·
 Related issues ·
 View source
 Fix is always available.

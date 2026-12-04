@@ -1,5 +1,6 @@
 # useless-else-on-loop (PLW0120)
 Added in v0.0.156 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the Pylint linter.
@@ -27,4 +28,7 @@ else:
 for item in items:
     print(item)
 print("All items printed")
+Fix safety
+This fix is marked unsafe if the else line has a trailing comment (e.g., else:  # comment),
+since the fix deletes the comment.
 ```

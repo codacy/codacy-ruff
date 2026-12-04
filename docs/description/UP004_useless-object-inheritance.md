@@ -1,5 +1,6 @@
 # useless-object-inheritance (UP004)
 Added in v0.0.155 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the pyupgrade linter.

@@ -1,5 +1,6 @@
 # unnecessary-double-cast-or-process (C414)
 Added in v0.0.70 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the flake8-comprehensions linter.

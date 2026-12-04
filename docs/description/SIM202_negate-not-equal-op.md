@@ -1,5 +1,6 @@
 # negate-not-equal-op (SIM202)
 Added in v0.0.213 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the flake8-simplify linter.

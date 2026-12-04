@@ -1,5 +1,6 @@
 # in-empty-collection (RUF060)
 Added in 0.15.0 ·
+Category: correctness ·
 Related issues ·
 View source
 ## What it does

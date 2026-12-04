@@ -1,5 +1,6 @@
 # pandas-nunique-constant-series-check (PD101)
 Added in v0.0.279 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the pandas-vet linter.

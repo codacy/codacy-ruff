@@ -1,5 +1,6 @@
 # datetime-min-max (DTZ901)
 Added in 0.10.0 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-datetimez linter.

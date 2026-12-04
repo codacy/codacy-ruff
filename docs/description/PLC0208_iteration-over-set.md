@@ -1,5 +1,6 @@
 # iteration-over-set (PLC0208)
 Added in v0.0.271 ·
+Category: performance ·
 Related issues ·
 View source
 Derived from the Pylint linter.

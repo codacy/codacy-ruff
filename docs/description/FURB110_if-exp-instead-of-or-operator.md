@@ -1,5 +1,6 @@
 # if-exp-instead-of-or-operator (FURB110)
 Added in 0.15.0 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the refurb linter.

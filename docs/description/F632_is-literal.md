@@ -1,5 +1,6 @@
 # is-literal (F632)
 Added in v0.0.39 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the Pyflakes linter.

@@ -1,5 +1,6 @@
 # builtin-variable-shadowing (A001)
 Added in v0.0.48 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-builtins linter.

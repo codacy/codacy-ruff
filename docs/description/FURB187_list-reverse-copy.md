@@ -1,5 +1,6 @@
 # list-reverse-copy (FURB187)
 Added in 0.5.0 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the refurb linter.

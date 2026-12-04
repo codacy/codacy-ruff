@@ -1,5 +1,6 @@
 # airflow-variable-name-task-id-mismatch (AIR001)
 Added in v0.0.271 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the Airflow linter.

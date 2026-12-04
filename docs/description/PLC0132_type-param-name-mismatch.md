@@ -1,5 +1,6 @@
 # type-param-name-mismatch (PLC0132)
 Added in v0.0.277 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the Pylint linter.

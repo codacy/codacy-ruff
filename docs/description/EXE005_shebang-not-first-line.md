@@ -1,5 +1,6 @@
 # shebang-not-first-line (EXE005)
 Added in v0.0.229 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-executable linter.

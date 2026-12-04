@@ -1,5 +1,6 @@
 # await-outside-async (PLE1142)
 Added in v0.0.150 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the Pylint linter.

@@ -1,5 +1,6 @@
 # line-contains-hack (FIX004)
 Added in v0.0.272 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-fixme linter.

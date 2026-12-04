@@ -1,5 +1,6 @@
 # numpy-legacy-random (NPY002)
 Added in v0.0.248 ·
+Category: suspicious ·
 Related issues ·
 View source
 ## What it does

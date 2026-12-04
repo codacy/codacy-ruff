@@ -1,5 +1,6 @@
 # unnecessary-list-comprehension-dict (C404)
 Added in v0.0.58 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the flake8-comprehensions linter.

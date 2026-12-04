@@ -1,5 +1,6 @@
 # relative-imports (TID252)
 Added in v0.0.169 ·
+Category: restriction ·
 Related issues ·
 View source
 Derived from the flake8-tidy-imports linter.

@@ -1,5 +1,6 @@
 # mixed-spaces-and-tabs (E101)
 Added in v0.0.229 ·
+Category: formatting ·
 Related issues ·
 View source
 Derived from the pycodestyle linter.

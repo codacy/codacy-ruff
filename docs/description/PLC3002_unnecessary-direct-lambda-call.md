@@ -1,5 +1,6 @@
 # unnecessary-direct-lambda-call (PLC3002)
 Added in v0.0.153 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the Pylint linter.

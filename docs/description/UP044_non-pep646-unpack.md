@@ -1,5 +1,6 @@
 # non-pep646-unpack (UP044)
 Added in 0.10.0 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the pyupgrade linter.

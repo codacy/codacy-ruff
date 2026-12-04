@@ -1,5 +1,6 @@
 # raw-string-in-exception (EM101)
 Added in v0.0.183 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-errmsg linter.

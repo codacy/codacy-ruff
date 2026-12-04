@@ -1,5 +1,6 @@
 # pass-statement-stub-body (PYI009)
 Added in v0.0.253 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the flake8-pyi linter.

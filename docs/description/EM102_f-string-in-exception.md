@@ -1,5 +1,6 @@
 # f-string-in-exception (EM102)
 Added in v0.0.183 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-errmsg linter.

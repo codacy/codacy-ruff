@@ -1,5 +1,6 @@
 # verbose-log-message (TRY401)
 Added in v0.0.250 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the tryceratops linter.

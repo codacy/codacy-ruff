@@ -1,5 +1,6 @@
 # none-not-at-end-of-union (RUF036)
 Added in 0.16.0 ·
+Category: style ·
 Related issues ·
 View source
 Fix is sometimes available.

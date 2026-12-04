@@ -1,5 +1,6 @@
 # future-annotations-in-stub (PYI044)
 Added in v0.0.273 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the flake8-pyi linter.

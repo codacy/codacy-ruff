@@ -1,5 +1,6 @@
 # never-union (RUF020)
 Added in v0.2.0 ·
+Category: correctness ·
 Related issues ·
 View source
 Fix is sometimes available.

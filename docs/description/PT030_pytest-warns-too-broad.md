@@ -1,5 +1,6 @@
 # pytest-warns-too-broad (PT030)
 Added in 0.12.0 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-pytest-style linter.

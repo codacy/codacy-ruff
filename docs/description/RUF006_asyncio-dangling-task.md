@@ -1,5 +1,6 @@
 # asyncio-dangling-task (RUF006)
 Added in v0.0.247 ·
+Category: pedantic ·
 Related issues ·
 View source
 ## What it does

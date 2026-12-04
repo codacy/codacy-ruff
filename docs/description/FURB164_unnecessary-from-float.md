@@ -1,5 +1,6 @@
 # unnecessary-from-float (FURB164)
 Added in 0.16.0 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the refurb linter.

@@ -1,5 +1,6 @@
 # numpy-deprecated-function (NPY003)
 Added in v0.0.276 ·
+Category: suspicious ·
 Related issues ·
 View source
 Fix is sometimes available.

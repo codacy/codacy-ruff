@@ -1,5 +1,6 @@
 # type-bivariance (PLC0131)
 Added in v0.0.278 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the Pylint linter.

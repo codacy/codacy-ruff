@@ -1,5 +1,6 @@
 # jinja2-autoescape-false (S701)
 Added in v0.0.220 ·
+Category: security ·
 Related issues ·
 View source
 Derived from the flake8-bandit linter.

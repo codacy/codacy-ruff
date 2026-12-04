@@ -1,5 +1,6 @@
 # explicit-f-string-type-conversion (RUF010)
 Added in v0.0.267 ·
+Category: complexity ·
 Related issues ·
 View source
 Fix is sometimes available.

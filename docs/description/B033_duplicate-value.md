@@ -1,5 +1,6 @@
 # duplicate-value (B033)
 Added in v0.0.271 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the flake8-bugbear linter.

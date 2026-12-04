@@ -1,5 +1,6 @@
 # missing-todo-description (TD005)
 Added in v0.0.269 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-todos linter.

@@ -1,5 +1,6 @@
 # call-datetime-fromtimestamp (DTZ006)
 Added in v0.0.188 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-datetimez linter.

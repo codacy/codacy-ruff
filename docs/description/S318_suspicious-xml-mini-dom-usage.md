@@ -1,5 +1,6 @@
 # suspicious-xml-mini-dom-usage (S318)
 Added in v0.0.258 ·
+Category: security ·
 Related issues ·
 View source
 Derived from the flake8-bandit linter.

@@ -1,5 +1,6 @@
 # django-non-leading-receiver-decorator (DJ013)
 Added in v0.0.246 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-django linter.

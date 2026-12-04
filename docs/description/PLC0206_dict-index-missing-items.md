@@ -1,5 +1,6 @@
 # dict-index-missing-items (PLC0206)
 Added in 0.8.0 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the Pylint linter.

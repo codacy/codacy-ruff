@@ -1,5 +1,6 @@
 # non-lowercase-variable-in-function (N806)
 Added in v0.0.89 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the pep8-naming linter.

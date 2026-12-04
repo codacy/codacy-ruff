@@ -1,5 +1,6 @@
 # if-expr-with-twisted-arms (SIM212)
 Added in v0.0.214 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-simplify linter.

@@ -1,5 +1,6 @@
 # compare-with-tuple (SIM109)
 Added in v0.0.213 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-simplify linter.

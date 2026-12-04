@@ -1,5 +1,6 @@
 # raise-within-try (TRY301)
 Added in v0.0.233 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the tryceratops linter.

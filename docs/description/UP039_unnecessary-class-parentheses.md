@@ -1,5 +1,6 @@
 # unnecessary-class-parentheses (UP039)
 Added in v0.0.273 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the pyupgrade linter.

@@ -1,5 +1,6 @@
 # except-with-empty-tuple (B029)
 Added in v0.0.250 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the flake8-bugbear linter.

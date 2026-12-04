@@ -1,5 +1,6 @@
 # deprecated-import (UP035)
 Added in v0.0.239 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the pyupgrade linter.
@@ -22,4 +23,7 @@ from collections import Sequence
 ## Use instead:
 ```
 from collections.abc import Sequence
+Fix safety
+This fix is marked unsafe if the import statement contains comments, since
+rewriting the import may delete them.
 ```

@@ -1,5 +1,6 @@
 # comparison-with-itself (PLR0124)
 Added in v0.0.273 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the Pylint linter.

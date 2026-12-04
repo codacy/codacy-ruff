@@ -1,5 +1,6 @@
 # unused-static-method-argument (ARG004)
 Added in v0.0.168 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-unused-arguments linter.

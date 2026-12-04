@@ -1,5 +1,6 @@
 # string-dot-format-invalid-format (F521)
 Added in v0.0.138 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the Pyflakes linter.

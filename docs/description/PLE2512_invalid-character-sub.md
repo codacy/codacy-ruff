@@ -1,5 +1,6 @@
 # invalid-character-sub (PLE2512)
 Added in v0.0.257 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the Pylint linter.

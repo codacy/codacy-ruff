@@ -1,5 +1,6 @@
 # dict-get-with-none-default (SIM910)
 Added in v0.0.261 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-simplify linter.

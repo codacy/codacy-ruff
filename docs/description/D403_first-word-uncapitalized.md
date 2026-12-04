@@ -1,5 +1,6 @@
 # first-word-uncapitalized (D403)
 Added in v0.0.69 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the pydocstyle linter.

@@ -1,5 +1,6 @@
 # call-datetime-without-tzinfo (DTZ001)
 Added in v0.0.188 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-datetimez linter.

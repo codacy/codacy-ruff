@@ -1,10 +1,11 @@
 # collections-named-tuple (PYI024)
 Added in v0.0.271 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-pyi linter.
 ## What it does
-Checks for uses of collections.namedtuple in stub files.
+Checks for uses of collections.namedtuple.
 ## Why is this bad?
 typing.NamedTuple is the "typed version" of collections.namedtuple.
 Inheriting from typing.NamedTuple creates a custom tuple subclass in

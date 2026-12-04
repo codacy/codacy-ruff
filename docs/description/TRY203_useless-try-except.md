@@ -1,5 +1,6 @@
 # useless-try-except (TRY203)
 Added in 0.7.0 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the tryceratops linter.

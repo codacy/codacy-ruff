@@ -1,5 +1,6 @@
 # logging-string-format (G001)
 Added in v0.0.236 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-logging-format linter.

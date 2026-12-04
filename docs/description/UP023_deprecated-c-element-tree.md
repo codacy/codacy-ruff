@@ -1,5 +1,6 @@
 # deprecated-c-element-tree (UP023)
 Added in v0.0.199 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the pyupgrade linter.

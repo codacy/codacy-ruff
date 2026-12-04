@@ -1,5 +1,6 @@
 # empty-type-checking-block (TC005)
 Added in 0.8.0 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-type-checking linter.

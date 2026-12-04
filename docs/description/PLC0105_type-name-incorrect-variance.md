@@ -1,5 +1,6 @@
 # type-name-incorrect-variance (PLC0105)
 Added in v0.0.278 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the Pylint linter.

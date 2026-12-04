@@ -1,5 +1,6 @@
 # break-outside-loop (F701)
 Added in v0.0.36 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the Pyflakes linter.

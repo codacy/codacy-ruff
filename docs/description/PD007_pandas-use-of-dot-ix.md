@@ -1,5 +1,6 @@
 # pandas-use-of-dot-ix (PD007)
 Added in v0.0.188 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the pandas-vet linter.

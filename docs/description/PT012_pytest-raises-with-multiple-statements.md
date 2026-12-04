@@ -1,5 +1,6 @@
 # pytest-raises-with-multiple-statements (PT012)
 Added in v0.0.208 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-pytest-style linter.

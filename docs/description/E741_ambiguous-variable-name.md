@@ -1,5 +1,6 @@
 # ambiguous-variable-name (E741)
 Added in v0.0.34 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the pycodestyle linter.

@@ -1,5 +1,6 @@
 # non-pep585-annotation (UP006)
 Added in v0.0.155 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the pyupgrade linter.

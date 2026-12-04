@@ -1,5 +1,6 @@
 # direct-logger-instantiation (LOG001)
 Added in v0.2.0 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the flake8-logging linter.

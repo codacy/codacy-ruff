@@ -1,5 +1,6 @@
 # replace-stdout-stderr (UP022)
 Added in v0.0.199 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the pyupgrade linter.

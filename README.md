@@ -7,7 +7,7 @@ You can also create a docker to integrate the tool and language of your choice!
 See the [codacy-engine-scala-seed](https://github.com/codacy/codacy-engine-scala-seed) repository for more information.
 
 ## Python compatibility
-Ruff is compatible with Python 3.13
+Ruff is compatible with Python 3.15
 
 ## Usage
 
@@ -60,7 +60,7 @@ Both generated JSON files above (plus the per-pattern markdown and `all-patterns
 | File | What it controls | What to check |
 |---|---|---|
 | `requirements.txt` → `ruff==<version>` | Which Ruff release is bundled, packaged into the Docker image, and read by `doc_generator.py` to stamp `docs/patterns.json`'s `"version"` field | Bump to the target version. This is the single source of truth for the Ruff version. |
-| `Dockerfile` → `FROM python:3.13-alpine3.XX` | Base Python/Alpine image the engine runs on | Historically bumped alongside Ruff version bumps (Alpine point-release bumps), even though not strictly tied to Ruff. Check for a newer Alpine tag when bumping Ruff, and bump the Python minor version only if Ruff explicitly requires it. |
+| `Dockerfile` → `FROM python:3.15-alpine3.XX` | Base Python/Alpine image the engine runs on | Historically bumped alongside Ruff version bumps (Alpine point-release bumps), even though not strictly tied to Ruff. Check for a newer Alpine tag when bumping Ruff, and bump the Python minor version only if Ruff explicitly requires it. |
 | `.circleci/config.yml` → `codacy/base` orb | Shared CircleCI steps (checkout, versioning, docker build/publish, tagging) | Check the latest published `codacy/base` orb version; historically bumped in the same commit as a Ruff version bump. |
 | `.circleci/config.yml` → `codacy/plugins-test` orb | Runs `codacy-plugins-test` in CI after the image is built | Bump only if asked or if the plugins-test orb has a relevant fix; not bumped in the two most recent Ruff bumps inspected. |
 | `requirements.txt` → `jsonpickle`, `numpy`, `pytest`, `toml` | Auxiliary Python deps used by the engine wrapper / test fixtures (e.g. NumPy-specific `NPY` rules need `numpy` installed so Ruff can resolve imports in fixtures) | Only bump if asked, or if `pip install` flags an incompatibility with the new Ruff version. |

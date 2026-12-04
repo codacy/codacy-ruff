@@ -1,5 +1,6 @@
 # unconventional-import-alias (ICN001)
 Added in v0.0.166 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-import-conventions linter.

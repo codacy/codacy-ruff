@@ -1,5 +1,6 @@
 # raise-vanilla-class (TRY002)
 Added in v0.0.236 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the tryceratops linter.

@@ -1,5 +1,6 @@
 # unnecessary-escaped-quote (Q004)
 Added in v0.2.0 ·
+Category: formatting ·
 Related issues ·
 View source
 Derived from the flake8-quotes linter.

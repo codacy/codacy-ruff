@@ -1,5 +1,6 @@
 # banned-import-alias (ICN002)
 Added in v0.0.262 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-import-conventions linter.

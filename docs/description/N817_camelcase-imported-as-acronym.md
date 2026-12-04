@@ -1,5 +1,6 @@
 # camelcase-imported-as-acronym (N817)
 Added in v0.0.82 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the pep8-naming linter.

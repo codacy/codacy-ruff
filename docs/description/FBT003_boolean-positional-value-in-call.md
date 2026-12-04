@@ -1,5 +1,6 @@
 # boolean-positional-value-in-call (FBT003)
 Added in v0.0.127 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-boolean-trap linter.

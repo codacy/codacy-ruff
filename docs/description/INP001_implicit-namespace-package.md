@@ -1,5 +1,6 @@
 # implicit-namespace-package (INP001)
 Added in v0.0.225 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-no-pep420 linter.
@@ -16,4 +17,12 @@ package" (see: PEP 420).
 Namespace packages are less widely used, so a package that lacks an
 __init__.py file is typically meant to be a regular package, and
 the absence of the __init__.py file is probably an oversight.
+Preview
+In preview, the rule also checks for packages without __init__.py files between two regular
+packages, such as bar in the project structure below.
+foo/
+├── __init__.py
+└── bar/
+    └── baz/
+        └── __init__.py
 ```

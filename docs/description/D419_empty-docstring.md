@@ -1,5 +1,6 @@
 # empty-docstring (D419)
 Added in v0.0.68 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the pydocstyle linter.

@@ -1,5 +1,6 @@
 # try-except-pass (S110)
 Added in v0.0.237 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-bandit linter.

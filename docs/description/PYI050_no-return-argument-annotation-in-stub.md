@@ -1,5 +1,6 @@
 # no-return-argument-annotation-in-stub (PYI050)
 Added in v0.0.272 ·
+Category: style ·
 Related issues ·
 View source
 Derived from the flake8-pyi linter.

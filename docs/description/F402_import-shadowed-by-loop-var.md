@@ -1,5 +1,6 @@
 # import-shadowed-by-loop-var (F402)
 Added in v0.0.44 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the Pyflakes linter.

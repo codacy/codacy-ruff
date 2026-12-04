@@ -1,5 +1,6 @@
 # banned-module-level-imports (TID253)
 Added in v0.0.285 ·
+Category: restriction ·
 Related issues ·
 View source
 Derived from the flake8-tidy-imports linter.

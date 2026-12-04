@@ -1,5 +1,6 @@
 # batched-without-explicit-strict (B911)
 Added in 0.10.0 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-bugbear linter.

@@ -1,5 +1,6 @@
 # new-line-after-last-paragraph (D209)
 Added in v0.0.68 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the pydocstyle linter.

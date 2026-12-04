@@ -1,5 +1,6 @@
 # unnecessary-future-import (UP010)
 Added in v0.0.155 ·
+Category: complexity ·
 Related issues ·
 View source
 Derived from the pyupgrade linter.

@@ -1,5 +1,6 @@
 # bad-version-info-comparison (PYI006)
 Added in v0.0.254 ·
+Category: suspicious ·
 Related issues ·
 View source
 Derived from the flake8-pyi linter.

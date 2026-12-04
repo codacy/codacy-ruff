@@ -1,5 +1,6 @@
 # glob (PTH207)
 Added in v0.0.281 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-use-pathlib linter.

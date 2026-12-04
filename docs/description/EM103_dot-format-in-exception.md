@@ -1,5 +1,6 @@
 # dot-format-in-exception (EM103)
 Added in v0.0.183 ·
+Category: pedantic ·
 Related issues ·
 View source
 Derived from the flake8-errmsg linter.

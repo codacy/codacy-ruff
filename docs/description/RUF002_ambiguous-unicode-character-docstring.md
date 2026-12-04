@@ -1,5 +1,6 @@
 # ambiguous-unicode-character-docstring (RUF002)
 Added in v0.0.102 ·
+Category: security ·
 Related issues ·
 View source
 ## What it does

@@ -1,5 +1,6 @@
 # surrounding-whitespace (D210)
 Added in v0.0.68 ·
+Category: formatting ·
 Related issues ·
 View source
 Derived from the pydocstyle linter.

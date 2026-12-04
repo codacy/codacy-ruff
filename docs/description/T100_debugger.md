@@ -1,5 +1,6 @@
 # debugger (T100)
 Added in v0.0.141 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the flake8-debugger linter.

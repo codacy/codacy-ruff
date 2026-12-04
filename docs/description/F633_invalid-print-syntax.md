@@ -1,5 +1,6 @@
 # invalid-print-syntax (F633)
 Added in v0.0.39 ·
+Category: correctness ·
 Related issues ·
 View source
 Derived from the Pyflakes linter.
