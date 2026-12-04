@@ -33,4 +33,9 @@ setattr(obj, "ſ", 1)
 getattr(obj, "ſ")  # Returns 1
 # But this would normalize to "s" and set a different attribute
 obj.ſ = 1  # This is interpreted as obj.s = 1, not obj.ſ = 1
+Known issues
+In some cases, a type checker may be able to analyze an assignment more
+thoroughly than a setattr call. Applying the fix in such cases may result
+in new type checking diagnostics, even if the runtime behavior of the code
+is unchanged.
 ```

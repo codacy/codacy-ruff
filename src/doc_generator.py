@@ -142,7 +142,6 @@ category_mapping = {
 }
 
 enabled_rules = [
-        "S101_assert",
         "S102_exec-builtin",
         "S103_bad-file-permissions",
         "S104_hardcoded-bind-all-interfaces",

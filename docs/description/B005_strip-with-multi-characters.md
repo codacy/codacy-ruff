@@ -30,4 +30,8 @@ mistake.
 ## Use instead:
 ```
 "text.txt".removesuffix(".txt")  # "text"
+Preview
+In preview, the diagnostic message reflects the actual method name
+(.strip(), .lstrip(), or .rstrip()), and the diagnostic range covers
+the method call rather than the entire expression.
 ```

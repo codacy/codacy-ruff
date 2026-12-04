@@ -20,4 +20,8 @@ def f():
 ```
 def f():
     print(5)
+Fix safety
+A trailing comment on the same line as the return statement is preserved.
+The fix is marked as unsafe if it would delete any other comments, such as
+comments inside a parenthesized return value.
 ```

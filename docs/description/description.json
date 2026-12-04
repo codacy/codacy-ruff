@@ -205,7 +205,7 @@
     {
         "patternId": "ANN401_any-type",
         "title": "any-type (ANN401)",
-        "description": "Checks that function arguments are annotated with a more specific type than\nAny.",
+        "description": "Checks that function arguments and return values are annotated with a more\nspecific type than Any.",
         "parameters": [],
         "timeToFix": 5
     },
@@ -2635,6 +2635,20 @@
         "patternId": "TID253_banned-module-level-imports",
         "title": "banned-module-level-imports (TID253)",
         "description": "Checks for module-level imports that should instead be imported lazily\n(e.g., within a function definition, or an if TYPE_CHECKING: block, or\nsome other nested context).",
+        "parameters": [],
+        "timeToFix": 5
+    },
+    {
+        "patternId": "TID254_lazy-import-mismatch",
+        "title": "lazy-import-mismatch (TID254)",
+        "description": "Enforces the configured lazy-import policy in contexts where lazy import\nis legal.\nThis rule is not enforced in stub files.",
+        "parameters": [],
+        "timeToFix": 5
+    },
+    {
+        "patternId": "TID255_lazy-import-immediately-resolved",
+        "title": "lazy-import-immediately-resolved (TID255)",
+        "description": "Checks for lazy imports that are resolved immediately at module load time.",
         "parameters": [],
         "timeToFix": 5
     },
@@ -5392,7 +5406,7 @@
     {
         "patternId": "RUF022_unsorted-dunder-all",
         "title": "unsorted-dunder-all (RUF022)",
-        "description": "Checks for __all__ definitions that are not ordered\naccording to an \"isort-style\" sort.\nAn isort-style sort orders items first according to their casing:\nSCREAMING_SNAKE_CASE names (conventionally used for global constants)\ncome first, followed by CamelCase names (conventionally used for\nclasses), followed by anything else. Within each category,\na natural sort\nis used to order the elements.",
+        "description": "Checks for __all__ definitions that are not ordered\naccording to an \"isort-style\" sort.\nAn isort-style sort orders items first according to their casing:\nSCREAMING_SNAKE_CASE names (conventionally used for global constants)\ncome first, followed by CamelCase names (conventionally used for\nclasses), followed by anything else. Within each category,\na natural sort\nis used to order the elements.\nNote that \"isort-style\" sorting here refers to how isort categorizes\nand orders imported symbols by casing (similar to isort's\norder-by-type\nsetting), rather than isort's\nsort-reexports\noption, which sorts __all__ strictly lexicographically.",
         "parameters": [],
         "timeToFix": 5
     },
@@ -5575,6 +5589,13 @@
         "patternId": "RUF068_duplicate-entry-in-dunder-all",
         "title": "duplicate-entry-in-dunder-all (RUF068)",
         "description": "Detects duplicate elements in __all__ definitions.",
+        "parameters": [],
+        "timeToFix": 5
+    },
+    {
+        "patternId": "RUF071_os-path-commonprefix",
+        "title": "os-path-commonprefix (RUF071)",
+        "description": "Checks for uses of os.path.commonprefix.",
         "parameters": [],
         "timeToFix": 5
     },

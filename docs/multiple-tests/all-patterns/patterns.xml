@@ -379,6 +379,8 @@
     <module name="TID251_banned-api" />
     <module name="TID252_relative-imports" />
     <module name="TID253_banned-module-level-imports" />
+    <module name="TID254_lazy-import-mismatch" />
+    <module name="TID255_lazy-import-immediately-resolved" />
     <module name="TD001_invalid-todo-tag" />
     <module name="TD002_missing-todo-author" />
     <module name="TD003_missing-todo-link" />
@@ -799,6 +801,7 @@
     <module name="RUF063_access-annotations-from-class-dict" />
     <module name="RUF064_non-octal-permissions" />
     <module name="RUF068_duplicate-entry-in-dunder-all" />
+    <module name="RUF071_os-path-commonprefix" />
     <module name="RUF100_unused-noqa" />
     <module name="RUF101_redirected-noqa" />
     <module name="RUF102_invalid-rule-code" />

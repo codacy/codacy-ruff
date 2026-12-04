@@ -12,6 +12,12 @@ come first, followed by CamelCase names (conventionally used for
 classes), followed by anything else. Within each category,
 a natural sort
 is used to order the elements.
+Note that "isort-style" sorting here refers to how isort categorizes
+and orders imported symbols by casing (similar to isort's
+order-by-type
+setting), rather than isort's
+sort-reexports
+option, which sorts __all__ strictly lexicographically.
 ## Why is this bad?
 Consistency is good. Use a common convention for __all__ to make your
 code more readable and idiomatic.

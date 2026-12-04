@@ -36,4 +36,6 @@ For example:
     f" World!"
 )
 See #10885 for more.
+Fix safety
+The fix is marked unsafe when it would create a docstring.
 ```
